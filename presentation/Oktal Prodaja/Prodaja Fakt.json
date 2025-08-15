@@ -1,0 +1,97 @@
+{
+  "presentationTable" : {
+    "name" : "Prodaja Fakt",
+    "hideIfTrue" : {
+      "expressionTemplate" : " VALUEOF(%1)",
+      "expressionObjects" : [ "variable:Variables.YESTERDAY" ]
+    },
+    "presentationColumns" : [ {
+      "name" : "Jedinica Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.JEDNICA MJERE"
+    }, {
+      "name" : "Broj Dokumenta Skraceno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.BRDOK"
+    }, {
+      "name" : "Broj Dokumenta EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.BRDOK EXT"
+    }, {
+      "name" : "Dok Otpremnica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DOK OTPREMNICA"
+    }, {
+      "name" : "Broj Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DOK PRODAJE"
+    }, {
+      "name" : "Broj Dokumenta Kup",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.BR DOK KUP"
+    }, {
+      "name" : "Dat Dok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DAT DOK"
+    }, {
+      "name" : "OD DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.OD DVO"
+    }, {
+      "name" : "DO DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DO DVO"
+    }, {
+      "name" : "DAT Likv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DAT LIKV"
+    }, {
+      "name" : "DOK Storna",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DOK STORNA"
+    }, {
+      "name" : "DOK Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.DOK STATUS"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.NAPOMENA"
+    }, {
+      "name" : "Sifra Cassa VO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.SIFRA CASSA VO"
+    }, {
+      "name" : "Tecaj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.TECAJ"
+    }, {
+      "name" : "Serija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.SERIJA"
+    }, {
+      "name" : "Rok Trajanja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.ROK TRAJANJA"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.KOLICINA"
+    }, {
+      "name" : "ZB Stopa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.ZB STOPA"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.POVRATNA NAKNADA"
+    }, {
+      "name" : "Cijena VPC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.CIJENA VPC"
+    }, {
+      "name" : "Fakturna Vrijednost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.FV"
+    }, {
+      "name" : "Veleprodajna Vrijednost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.VPV"
+    }, {
+      "name" : "Realizacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.REALIZACIJA"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.MPR"
+    }, {
+      "name" : "Akcijski Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.AKR"
+    }, {
+      "name" : "Veleprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.VPR"
+    }, {
+      "name" : "Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.RABAT"
+    }, {
+      "name" : "Porez",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.F PRODAJA.POREZ"
+    } ]
+  }
+}

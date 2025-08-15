@@ -1,0 +1,242 @@
+{
+  "logicalTable" : {
+    "name" : "F STANJE ZALIHA",
+    "type" : "FACT",
+    "logicalColumns" : [ {
+      "name" : "ID VLASNIK",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.TVRTKA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ID SKLADISTA",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.SKLADISTE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ID ARTIKLA",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "SERIJA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.SERIJA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ROK",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.ROK" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "STVARNA ZALIHA",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.STVARNA_ZALIHA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "REZERVIRANO",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.REZERVIRANO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "NEUSKLADJENO",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.NEUSKLADJENO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "BLOKIRANO",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.BLOKIRANO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "RASPOLOZIVO",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.RASPOLOZIVO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ID DATE",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.DATE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "PRVI ULAZ",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.PRVI_ULAZ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ZADNJA CIJENA",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.ZADNJA_CIJENA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "PROSJECNA CIJENA",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "F_STANJE_ZALIHA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_STANJE_ZALIHA.PROSJECNA_CIJENA" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "F_STANJE_ZALIHA",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.F_STANJE_ZALIHA" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "joins" : [ {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.D ARTIKL",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.D DATUM",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.D SKLADISTE",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.D TVRTKA",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Stanje Zaliha i Prodaja.V F PROD 05",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    } ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "presentationTable" : {
+    "name" : "Cjenik Nabava",
+    "presentationColumns" : [ {
+      "name" : "VLASNIK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.VLASNIK"
+    }, {
+      "name" : "SIFRA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.SIFRA"
+    }, {
+      "name" : "VALUTA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.VALUTA"
+    }, {
+      "name" : "TIP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.TIP"
+    }, {
+      "name" : "SIFRA PARTNERA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.SIFRA PARTNERA"
+    }, {
+      "name" : "OPIS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.OPIS"
+    }, {
+      "name" : "ID SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.ID SOURCE"
+    }, {
+      "name" : "VRST DOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.VRST DOK"
+    }, {
+      "name" : "BRDOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.BRDOK"
+    }, {
+      "name" : "BRDOK EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.BRDOK EXT"
+    }, {
+      "name" : "NAPOMENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.NAPOMENA"
+    }, {
+      "name" : "STATUS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.STATUS"
+    }, {
+      "name" : "ŠIFRA ARTIKLA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.SIFRA_ARTIKLA"
+    }, {
+      "name" : "DOVALJAČKA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.DOBAVLJACKA_CIJENA"
+    }, {
+      "name" : "DATUM OD",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.DATUM OD"
+    }, {
+      "name" : "DATUM DO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D CJENIK NAB.DATUM DO"
+    } ]
+  }
+}

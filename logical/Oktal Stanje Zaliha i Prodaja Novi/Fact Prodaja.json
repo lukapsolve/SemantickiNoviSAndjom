@@ -1,0 +1,809 @@
+{
+  "logicalTable" : {
+    "name" : "Fact Prodaja",
+    "type" : "FACT",
+    "logicalColumns" : [ {
+      "name" : "Tvrtka Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.TVRTKA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Mj Troska Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.MJ_TROSKA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Vrsta Dokumenta Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.VRSTA_DOKUMENTA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Podvrsta Dokumenta Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.PODVRSTA_DOKUMENTA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Razlog Dokumenta Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.RAZLOG_DOKUMENTA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tip Dokumenta Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.TIP_DOKUMENTA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.PARTNER_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dostavno Mjesto Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DOSTAVNO_MJESTO_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Date Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DATE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cassa Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.CASSA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Radnik Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.RADNIK_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Komercijalist Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOMERCIJALIST_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Artikl Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tender Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.TENDER_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jedinica Mjere",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.JEDINICA_MJERE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Br Dok",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.BR_DOK" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Brdok Ext",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.BRDOK_EXT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dok Otpremnica",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DOK_OTPREMNICA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dok Prodaje",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DOK_PRODAJE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Brdok Kup",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.BRDOK_KUP" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datdok",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DATDOK" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Od Dvo",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.OD_DVO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Do Dvo",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DO_DVO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dat Likv",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DAT_LIKV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dok Storna",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DOK_STORNA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dok Status",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.DOK_STATUS" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Napomena",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.NAPOMENA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Sifra Cassa Vo",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.SIFRA_CASSA_VO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tecaj",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.TECAJ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Serija",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.SERIJA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Rok Trajanja",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.ROK_TRAJANJA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Kolicina Po Godini",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija po Kupcu" ]
+      }
+    }, {
+      "name" : "Zb Stopa",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.ZB_STOPA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Povratna Naknada",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.POVRATNA_NAKNADA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cijena Vpc",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.CIJENA_VPC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Fv",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.FV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Vpv",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.VPV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Realizacija",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.REALIZACIJA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM"
+      }
+    }, {
+      "name" : "Mpr",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.MPR" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Akr",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.AKR" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Vpr",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.VPR" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Rabat",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.RABAT" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifra Proizvoda" ]
+      }
+    }, {
+      "name" : "Porez",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.POREZ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Skladiste Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.SKLADISTE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Akcija Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.AKCIJA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Valuta Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.VALUTA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Robni Report Flag",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.ROBNI_REPORT_FLAG" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Kolicina Po Quarteru",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Quarter", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija po Kupcu" ]
+      }
+    }, {
+      "name" : "Kolicina Po Mjesecu",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija po Kupcu" ]
+      }
+    }, {
+      "name" : "Kolicina",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija po Kupcu" ]
+      }
+    }, {
+      "name" : "Kolicina po Trzistu",
+      "description" : "Kolicina Prodata po Trzistu Domaci/Ino",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija Kupca Domaci/Ino", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail" ]
+      }
+    }, {
+      "name" : "Kolicina po Grupaciji Kupca",
+      "description" : "Prodata kolicina po Grupaciji Kupca",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija Kupca" ]
+      }
+    }, {
+      "name" : "Kolicina po Vrsti Kupca",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Fact Prodaja",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Fact Prodaja.KOLICINA" ]
+          }
+        } ]
+      },
+      "aggregation" : {
+        "rule" : "SUM",
+        "aggregateByLevels" : [ "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail", "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Vrsta Kupca" ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "Fact Prodaja",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL_1.DWH.Fact Prodaja" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "joins" : [ {
+      "rightTable" : "logicalTable:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Oktal Stanje Zaliha i Prodaja Novi.Dim Date",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    } ]
+  }
+}

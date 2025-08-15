@@ -1,0 +1,88 @@
+{
+  "logicalTable" : {
+    "name" : "V D REFQ",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "ARTIKL ID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_REFQ",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_REFQ.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_REFQ",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_REFQ.ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LAST UPDATE DATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_REFQ",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_REFQ.LAST_UPDATE_DATE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "SIFRA NABAVNA ORGANIZACIJA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_REFQ",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_REFQ.SIFRA_NABAVNA_ORGANIZACIJA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "NAZIV NABAVNA ORGANIZACIJA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_REFQ",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_REFQ.NAZIV_NABAVNA_ORGANIZACIJA" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "V_D_REFQ",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.V_D_REFQ" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "ID" ]
+  }
+}

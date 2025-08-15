@@ -1,0 +1,340 @@
+{
+  "logicalTable" : {
+    "name" : "V_D_CJENIK_PROD",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CJENIK_PROD_ID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.CJENIK_PROD_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "VLASNIK",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.VLASNIK" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "SIF_CJ",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.SIF_CJ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "NAZIV",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.NAZIV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IND_VM",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.IND_VM" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IND_VAL",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.IND_VAL" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IND_OSN",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.IND_OSN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LOGNAME",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.LOGNAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CREATED_BY",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.CREATED_BY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CREATION_DATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.CREATION_DATE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LAST_UPDATED_BY",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.LAST_UPDATED_BY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.LAST_UPDATE_DATE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IND_SRV",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.IND_SRV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IND_VEZ",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.IND_VEZ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ID_SOURCE",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.ID_SOURCE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "NAPOMENA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.NAPOMENA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LIKVIDIRAO",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.LIKVIDIRAO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "ŠIFRA_ARTIKLA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.ŠIFRA_ARTIKLA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CIJENA_VPC",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.CIJENA_VPC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "BRDOK",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.BRDOK" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "DATUM_OD",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.DATUM_OD" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "DATUM_DO",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_D_CJENIK_PROD",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.DATUM_DO" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "V_D_CJENIK_PROD",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.V_D_CJENIK_PROD" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "ARTIKL_ID" ]
+  }
+}

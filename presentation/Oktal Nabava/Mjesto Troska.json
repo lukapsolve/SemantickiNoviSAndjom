@@ -1,0 +1,45 @@
+{
+  "presentationTable" : {
+    "name" : "Mjesto Troska",
+    "presentationColumns" : [ {
+      "name" : "Mjesto Troska ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.MJTROSKAID"
+    }, {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.VLASNIK"
+    }, {
+      "name" : "Sifra Mjesta Troska",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.SIFRAMJTROSKA"
+    }, {
+      "name" : "Organizaciona Jedinica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.ORGJED"
+    }, {
+      "name" : "Naziv Mjesta Troska",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.NAZIVMJTROSKA"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.ULICA"
+    }, {
+      "name" : "Telefon",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.FAX"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.REGIJA"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.INDVAL"
+    }, {
+      "name" : "Logname",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.LOGNAME"
+    }, {
+      "name" : "Sifra Nad",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_MJ_TROSKA.SIFRANAD"
+    } ]
+  }
+}

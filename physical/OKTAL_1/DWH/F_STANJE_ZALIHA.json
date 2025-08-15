@@ -1,0 +1,96 @@
+{
+  "physicalTable" : {
+    "name" : "F_STANJE_ZALIHA",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "TVRTKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SKLADISTE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SERIJA",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "ROK",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "STVARNA_ZALIHA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "REZERVIRANO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NEUSKLADJENO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "BLOKIRANO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RASPOLOZIVO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "PRVI_ULAZ",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "ZADNJA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "PROSJECNA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : false
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DATUM",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL_1.DWH.F_STANJE_ZALIHA.DATE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL_1.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL_1.DWH.F_STANJE_ZALIHA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL_1.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    } ]
+  }
+}

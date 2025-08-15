@@ -1,0 +1,200 @@
+{
+  "logicalTable" : {
+    "name" : "D JEDINICE MJERE",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "ID JEDINICA MJERE",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.JEDINICE_MJERE_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "JEDINICA MJERE",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.JEDMJER" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "OZNAKA",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.OZNAKA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "NAZIV",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.NAZIV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "OSNJED",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.OSN_JED" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "OMJER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.OMJER" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "INDVAL",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.IND_VAL" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LOGNAME",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.LOGNAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "IDSOURCE",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.ID_SOURCE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CREATEDBY",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.CREATED_BY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "CREATIONDATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.CREATION_DATE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LASTUPDATEDBY",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.LAST_UPDATED_BY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "LASTUPDATEDATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_JEDINICE_MJERE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.LAST_UPDATE_DATE" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "D_JEDINICE_MJERE",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.D_JEDINICE_MJERE" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "ID JEDINICA MJERE" ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "Ugovori Prodaja",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.VLASNIK"
+    }, {
+      "name" : "Sifra Kupca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.SIFRA_KUPCA"
+    }, {
+      "name" : "Brug Txt",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.BRUG_TXT"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.NAPOMENA"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.IND_VAL"
+    }, {
+      "name" : "Ind Osn",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.IND_OSN"
+    }, {
+      "name" : "Vrsta Anex",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.VRSTA_ANEX"
+    }, {
+      "name" : "Branex Txt",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.BRANEX_TXT"
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.STATUS"
+    }, {
+      "name" : "Branex",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.BRANEX"
+    }, {
+      "name" : "Vrsta Klz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.VRSTA_KLZ"
+    }, {
+      "name" : "Podvrsta Klz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.PODVRSTA_KLZ"
+    }, {
+      "name" : "Vrijednost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.VRIJEDNOST"
+    }, {
+      "name" : "Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.DATUM_OD"
+    }, {
+      "name" : "Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.DATUM_DO"
+    }, {
+      "name" : "Datum Od Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.DATUM_OD_ID"
+    }, {
+      "name" : "Datum Do Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.DATUM_DO_ID"
+    }, {
+      "name" : "Partner Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_UGOVORI_PROD.PARTNER_ID"
+    } ]
+  }
+}

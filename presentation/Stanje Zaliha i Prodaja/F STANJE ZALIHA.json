@@ -1,0 +1,48 @@
+{
+  "presentationTable" : {
+    "name" : "F STANJE ZALIHA",
+    "presentationColumns" : [ {
+      "name" : "ID VLASNIK",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ID VLASNIK"
+    }, {
+      "name" : "ID SKLADISTA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ID SKLADISTA"
+    }, {
+      "name" : "ID ARTIKLA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ID ARTIKLA"
+    }, {
+      "name" : "SERIJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.SERIJA"
+    }, {
+      "name" : "ROK",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ROK"
+    }, {
+      "name" : "STVARNA ZALIHA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.STVARNA ZALIHA"
+    }, {
+      "name" : "REZERVIRANO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.REZERVIRANO"
+    }, {
+      "name" : "NEUSKLADJENO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.NEUSKLADJENO"
+    }, {
+      "name" : "BLOKIRANO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.BLOKIRANO"
+    }, {
+      "name" : "RASPOLOZIVO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.RASPOLOZIVO"
+    }, {
+      "name" : "ID DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ID DATE"
+    }, {
+      "name" : "PRVI ULAZ",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.PRVI ULAZ"
+    }, {
+      "name" : "ZADNJA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.ZADNJA CIJENA"
+    }, {
+      "name" : "PROSJECNA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.F STANJE ZALIHA.PROSJECNA CIJENA"
+    } ]
+  }
+}

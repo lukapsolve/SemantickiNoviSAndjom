@@ -1,0 +1,138 @@
+{
+  "presentationTable" : {
+    "name" : "Artikl",
+    "presentationColumns" : [ {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sifra Artikla"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Naziv Artikla"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Maloprodajni Rabat"
+    }, {
+      "name" : "Sifra Proizvoda",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sifra Proizvoda"
+    }, {
+      "name" : "Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Visina"
+    }, {
+      "name" : "Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sirina"
+    }, {
+      "name" : "Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Duljina"
+    }, {
+      "name" : "Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Tezina"
+    }, {
+      "name" : "CARTARST",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.CARTARST"
+    }, {
+      "name" : "Ind Analize",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Ind Analize"
+    }, {
+      "name" : "Neto Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Neto Tezina"
+    }, {
+      "name" : "Kom Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Kom Naziv"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Povratna Naknada"
+    }, {
+      "name" : "Datum Ativacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Datum Aktivacije"
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Datum Prve Aktivacije"
+    }, {
+      "name" : "Source ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Source ID"
+    }, {
+      "name" : "Cel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Cel Duljina"
+    }, {
+      "name" : "Cel Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Cel Sirina"
+    }, {
+      "name" : "Cel Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Cel Visina"
+    }, {
+      "name" : "Cel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Cel Tezina"
+    }, {
+      "name" : "Cel Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Cel Koeficijent"
+    }, {
+      "name" : "Sk Ukupno Pakiranje",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sk Ukupno Pakiranje"
+    }, {
+      "name" : "Bel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BELDULJINA"
+    }, {
+      "name" : "Bel Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BELSIRINA"
+    }, {
+      "name" : "Bel Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BELVISINA"
+    }, {
+      "name" : "Bel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BELTEZINA"
+    }, {
+      "name" : "Bel Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BELKOLEFICIJENT"
+    }, {
+      "name" : "Prim Dob Part",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.PRIMDOBPART"
+    }, {
+      "name" : "Prim Dob D Mj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.PRIMDOBDMJ"
+    }, {
+      "name" : "Barkod",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.BARKOD"
+    }, {
+      "name" : "Kataloski",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.KATALOSKI"
+    }, {
+      "name" : "Cezih",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.CEZIH"
+    }, {
+      "name" : "ISO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.ISO"
+    }, {
+      "name" : "Oznaka Ostalo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.OZNAKAOSTALO"
+    }, {
+      "name" : "PDV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.PDV"
+    }, {
+      "name" : "Dobavljacka cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.DOVALJAČKA CIJENA"
+    }, {
+      "name" : "Datum Od - Dobavljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.DATUM OD"
+    }, {
+      "name" : "Datum Do - Dobavljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.DATUM DO"
+    }, {
+      "name" : "Sifra - naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sifra - naziv Artikla"
+    }, {
+      "name" : "ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.ARTIKL ID"
+    }, {
+      "name" : "Klasifikator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.INTKLAS"
+    }, {
+      "name" : "Sifra - Naziv Partnera",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Sifra Naziv Partner"
+    }, {
+      "name" : "Naziv Partnera",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.Naziv Partner"
+    }, {
+      "name" : "Sifra Partnera",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_ARTIKL.SIFRA PARTNERA"
+    } ]
+  }
+}

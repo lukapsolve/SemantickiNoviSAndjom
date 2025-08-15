@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "D TVRTKA",
+    "presentationColumns" : [ {
+      "name" : "TVRTKA ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.TVRTKA ID"
+    }, {
+      "name" : "SIFRA TVRTKE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.SIFRA TVRTKE"
+    }, {
+      "name" : "NAZIV TVRTKE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.NAZIV TVRTKE"
+    }, {
+      "name" : "MATBR",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.MATBR"
+    }, {
+      "name" : "MJESTO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.MJESTO"
+    }, {
+      "name" : "ULICA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.ULICA"
+    }, {
+      "name" : "PHONE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.PHONE"
+    }, {
+      "name" : "FAX",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.FAX"
+    }, {
+      "name" : "IND VAL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.IND VAL"
+    }, {
+      "name" : "LOGNAME",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.LOGNAME"
+    }, {
+      "name" : "IND KNJIZ",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.IND KNJIZ"
+    }, {
+      "name" : "CREATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.CREATED BY"
+    }, {
+      "name" : "CREATION DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.CREATION DATE"
+    }, {
+      "name" : "LAST UPDATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.LAST UPDATED BY"
+    }, {
+      "name" : "LAST UPDATE DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.LAST UPDATE DATE"
+    }, {
+      "name" : "VALUTA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.VALUTA"
+    }, {
+      "name" : "OIB",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.OIB"
+    }, {
+      "name" : "ID SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D TVRTKA.ID SOURCE"
+    } ]
+  }
+}

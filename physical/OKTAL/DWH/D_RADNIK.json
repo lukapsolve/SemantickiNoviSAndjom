@@ -1,0 +1,92 @@
+{
+  "physicalTable" : {
+    "name" : "D_RADNIK",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "RADNIK_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "VLASNIK",
+      "dataType" : "VARCHAR",
+      "length" : 3,
+      "nullable" : true
+    }, {
+      "name" : "MATBR",
+      "dataType" : "VARCHAR",
+      "length" : 6,
+      "nullable" : true
+    }, {
+      "name" : "JMBG",
+      "dataType" : "VARCHAR",
+      "length" : 13,
+      "nullable" : true
+    }, {
+      "name" : "PREZIME",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "IME",
+      "dataType" : "VARCHAR",
+      "length" : 15,
+      "nullable" : true
+    }, {
+      "name" : "PREZ_IME",
+      "dataType" : "VARCHAR",
+      "length" : 46,
+      "nullable" : true
+    }, {
+      "name" : "CRO_NAZIV",
+      "dataType" : "VARCHAR",
+      "length" : 46,
+      "nullable" : true
+    }, {
+      "name" : "IND_VAL",
+      "dataType" : "VARCHAR",
+      "length" : 1,
+      "nullable" : true
+    }, {
+      "name" : "LOGNAME",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "CREATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "CREATION_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "OIB",
+      "dataType" : "VARCHAR",
+      "length" : 11,
+      "nullable" : true
+    }, {
+      "name" : "ID_SOURCE",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "RADNIK_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "presentationTable" : {
+    "name" : "Fact Prodaja",
+    "presentationColumns" : [ {
+      "name" : "Tvrtka Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Tvrtka Id"
+    }, {
+      "name" : "Mj Troska Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Mj Troska Id"
+    }, {
+      "name" : "Vrsta Dokumenta Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Vrsta Dokumenta Id"
+    }, {
+      "name" : "Podvrsta Dokumenta Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Podvrsta Dokumenta Id"
+    }, {
+      "name" : "Razlog Dokumenta Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Razlog Dokumenta Id"
+    }, {
+      "name" : "Tip Dokumenta Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Tip Dokumenta Id"
+    }, {
+      "name" : "Partner Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Partner Id"
+    }, {
+      "name" : "Dostavno Mjesto Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dostavno Mjesto Id"
+    }, {
+      "name" : "Date Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Date Id"
+    }, {
+      "name" : "Cassa Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Cassa Id"
+    }, {
+      "name" : "Radnik Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Radnik Id"
+    }, {
+      "name" : "Komercijalist Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Komercijalist Id"
+    }, {
+      "name" : "Artikl Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Artikl Id"
+    }, {
+      "name" : "Tender Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Tender Id"
+    }, {
+      "name" : "Jedinica Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Jedinica Mjere"
+    }, {
+      "name" : "Br Dok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Br Dok"
+    }, {
+      "name" : "Brdok Ext",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Brdok Ext"
+    }, {
+      "name" : "Dok Otpremnica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dok Otpremnica"
+    }, {
+      "name" : "Dok Prodaje",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dok Prodaje"
+    }, {
+      "name" : "Brdok Kup",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Brdok Kup"
+    }, {
+      "name" : "Datdok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Datdok"
+    }, {
+      "name" : "Od Dvo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Od Dvo"
+    }, {
+      "name" : "Do Dvo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Do Dvo"
+    }, {
+      "name" : "Dat Likv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dat Likv"
+    }, {
+      "name" : "Dok Storna",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dok Storna"
+    }, {
+      "name" : "Dok Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Dok Status"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Napomena"
+    }, {
+      "name" : "Sifra Cassa Vo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Sifra Cassa Vo"
+    }, {
+      "name" : "Tecaj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Tecaj"
+    }, {
+      "name" : "Serija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Serija"
+    }, {
+      "name" : "Rok Trajanja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Rok Trajanja"
+    }, {
+      "name" : "Kolicina Po Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina Po Godini"
+    }, {
+      "name" : "Zb Stopa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Zb Stopa"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Povratna Naknada"
+    }, {
+      "name" : "Cijena Vpc",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Cijena Vpc"
+    }, {
+      "name" : "Fv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Fv"
+    }, {
+      "name" : "Vpv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Vpv"
+    }, {
+      "name" : "Realizacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Realizacija"
+    }, {
+      "name" : "Mpr",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Mpr"
+    }, {
+      "name" : "Akr",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Akr"
+    }, {
+      "name" : "Vpr",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Vpr"
+    }, {
+      "name" : "Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Rabat"
+    }, {
+      "name" : "Porez",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Porez"
+    }, {
+      "name" : "Skladiste Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Skladiste Id"
+    }, {
+      "name" : "Akcija Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Akcija Id"
+    }, {
+      "name" : "Valuta Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Valuta Id"
+    }, {
+      "name" : "Robni Report Flag",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Robni Report Flag"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina"
+    }, {
+      "name" : "Kolicina Po Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina Po Mjesecu"
+    }, {
+      "name" : "Kolicina Po Quarteru",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina Po Quarteru"
+    }, {
+      "name" : "Kolicina Po Grupaciji Kupca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina po Grupaciji Kupca"
+    }, {
+      "name" : "Kolicina Po Trzistu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina po Trzistu"
+    }, {
+      "name" : "Kolicina Po Vrsti Kupca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Prodaja.Kolicina po Vrsti Kupca"
+    } ]
+  }
+}

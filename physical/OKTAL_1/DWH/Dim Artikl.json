@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "Dim Artikl",
+    "sourceTable": "physicalTable:OKTAL_1.DWH.D_ARTIKL",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "ARTIKL_ID"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "Nabava",
+    "presentationColumns" : [ {
+      "name" : "Indikator Realizacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.INDIKATORREALIZACIJE"
+    }, {
+      "name" : "Broj Dokumenta Ext",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.BRDOKEXT"
+    }, {
+      "name" : "Broj Primke",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.BROJPRIMKE"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.KOLICINA"
+    }, {
+      "name" : "Realzirana Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.REALIZIRANAKOLICINA"
+    }, {
+      "name" : "Najavljena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.NAJAVLJENAKOLICINA"
+    }, {
+      "name" : "Kolicina Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.KOLICINARABAT"
+    }, {
+      "name" : "Kolicina Jedinice Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.KOLICINAJEDMJER"
+    }, {
+      "name" : "Jedinicna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.JEDINICNACIJENA"
+    }, {
+      "name" : "Jedinicni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.JEDINICNIRABAT"
+    }, {
+      "name" : "Jedinicna Cijena Ext",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.JEDINICNACIJENAEXT"
+    }, {
+      "name" : "Rabat Stopa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.RABATSTOPA"
+    }, {
+      "name" : "Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.KOEFICIJENT"
+    }, {
+      "name" : "Iznos",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.IZNOS"
+    }, {
+      "name" : "Odobrena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.ODOBRENAKOLICINA"
+    }, {
+      "name" : "Potvrdjena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.POTVRDJENAKOLICINA"
+    }, {
+      "name" : "LASTUPDATEDATE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.LASTUPDATEDATE"
+    }, {
+      "name" : "DATE_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_NABAVA.DATE_ID"
+    } ]
+  }
+}

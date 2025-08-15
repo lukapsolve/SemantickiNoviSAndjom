@@ -1,0 +1,177 @@
+{
+  "presentationTable" : {
+    "name" : "Kupac",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VLASNIK"
+    }, {
+      "name" : "Dobavljac Indikator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.INDDOBAVLJAC"
+    }, {
+      "name" : "Kupac Indikator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.INDKUPAC"
+    }, {
+      "name" : "Partner Sifra",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.SIFRAPARTNER"
+    }, {
+      "name" : "Naziv Kupca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.NAZIVPARTNER"
+    }, {
+      "name" : "Puni Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.PUNINAZIV"
+    }, {
+      "name" : "OIB",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.OIB"
+    }, {
+      "name" : "VAT ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VATID"
+    }, {
+      "name" : "VAT ID3Z",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VATID3Z"
+    }, {
+      "name" : "Email",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EMAIL"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.DRZAVA"
+    }, {
+      "name" : "VAL Indikator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.INDVAL"
+    }, {
+      "name" : "Prezime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.PREZIME"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.ULICA"
+    }, {
+      "name" : "POBL",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.POBL"
+    }, {
+      "name" : "Phone",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.FAX"
+    }, {
+      "name" : "Vrsta PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VRSTPP"
+    }, {
+      "name" : "Naziv Vrste PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.NAZVRSTVRSTAPP"
+    }, {
+      "name" : "Ind Val PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.INDVALPP"
+    }, {
+      "name" : "Broj PTT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.PTTBROJ"
+    }, {
+      "name" : "Naziv Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.NAZMJ"
+    }, {
+      "name" : "Grupacija 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.GRUPACIJA1"
+    }, {
+      "name" : "Grupacija 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.GRUPACIJA2"
+    }, {
+      "name" : "Grupacija 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.GRUPACIJA3"
+    }, {
+      "name" : "OTC Akcije 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.OTCAKCIJE1"
+    }, {
+      "name" : "OTC Akcije 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.OTCAKCIJE2"
+    }, {
+      "name" : "OTC Akcije 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.OTCAKCIJE3"
+    }, {
+      "name" : "Mail Nab 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILNAB1"
+    }, {
+      "name" : "Mail Nab 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILNAB2"
+    }, {
+      "name" : "Mail Nab 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILNAB3"
+    }, {
+      "name" : "Mail Mar 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILMAR1"
+    }, {
+      "name" : "Mail Mar 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILMAR2"
+    }, {
+      "name" : "Mail Mar 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILMAR3"
+    }, {
+      "name" : "Mail RAV 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILRAV1"
+    }, {
+      "name" : "Mail RAV 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILRAV2"
+    }, {
+      "name" : "Mail RAV 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILRAV3"
+    }, {
+      "name" : "EDI Posrednik 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIPOSREDNIK1"
+    }, {
+      "name" : "EDI Posrednik 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIPOSREDNIK2"
+    }, {
+      "name" : "EDI Posrednik 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIPOSREDNIK3"
+    }, {
+      "name" : "EDI FMT Narudzbe 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIFMTNARUDZBE1"
+    }, {
+      "name" : "EDI FMT Narudzbe 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIFMTNARUDZBE2"
+    }, {
+      "name" : "EDI FMT Narudzbe 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.EDIFMTNARUDZBE3"
+    }, {
+      "name" : "B2B Portal 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.B2BPORTAL1"
+    }, {
+      "name" : "B2B Portal 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.B2BPORTAL2"
+    }, {
+      "name" : "B2B Portal 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.B2BPORTAL3"
+    }, {
+      "name" : "Mail Odobrenja 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILODOBRENJA1"
+    }, {
+      "name" : "Mail Odobrenja 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILODOBRENJA2"
+    }, {
+      "name" : "Mail Odobrenja 3",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.MAILODOBRENJA3"
+    }, {
+      "name" : "VALIDFROM",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VALIDFROM"
+    }, {
+      "name" : "VALIDTO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.VALIDTO"
+    }, {
+      "name" : "ISCURRENT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.ISCURRENT"
+    }, {
+      "name" : "PARTNERID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.PARTNERID"
+    }, {
+      "name" : "Sifra Naziv Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.SIFRA_NAZIV_PARTNER"
+    }, {
+      "name" : "TRZISTE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.TRZISTE"
+    }, {
+      "name" : "GRUPACIJA KUPAC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_D_KUPAC.GRUPACIJA KUPAC"
+    } ]
+  }
+}

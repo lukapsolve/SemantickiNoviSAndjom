@@ -1,0 +1,42 @@
+{
+  "presentationTable" : {
+    "name" : "Tvrtka",
+    "presentationColumns" : [ {
+      "name" : "Sifra Tvrtke",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.SIFRA_TVRTKE"
+    }, {
+      "name" : "Naziv Tvrtke",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.NAZIV_TVRTKE"
+    }, {
+      "name" : "Maticni Broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.MATBR"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.ULICA"
+    }, {
+      "name" : "Phone",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.FAX"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.IND_VAL"
+    }, {
+      "name" : "Ind Knjiz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.IND_KNJIZ"
+    }, {
+      "name" : "Valuta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.VALUTA"
+    }, {
+      "name" : "OIB",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.OIB"
+    }, {
+      "name" : "ID_SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_TVRTKA.ID_SOURCE"
+    } ]
+  }
+}

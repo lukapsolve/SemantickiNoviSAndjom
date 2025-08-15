@@ -1,0 +1,71 @@
+{
+  "subjectArea" : {
+    "name" : "Oktal Nabava",
+    "sourceBusinessModel" : "businessModel:Oktal Nabava",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Oktal Nabava.Artikl"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Datum"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Dostavno Mjesto"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Jedinice Mjere"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Mjesto Troska"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Skladiste"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Valuta"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Vrsta Dokumenta"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Nabava"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Ugovori Nabava"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Vrsta Artikla"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Kupac"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Refq"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Cjenik Prodaja"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Skladiste Fact"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Dobavljac"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Detalji Artikla"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Tvrtka"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Prodaja Fakt"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Akcije"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Komercijalist"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Radniik"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Ugovori Prodaja"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Stanje Zaliha Fact"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Cjenik Nabava"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Zalihe prodaja"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Zalihe Nabava Prodaja"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.V F NABAVA"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Prodaja Grupacije"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.D Svojstva Artikla"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Cjenici"
+    }, {
+      "name" : "presentationTable:Oktal Nabava.Prodaja 2"
+    } ]
+  }
+}

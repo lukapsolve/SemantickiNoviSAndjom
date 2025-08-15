@@ -1,0 +1,15 @@
+{
+  "presentationTable" : {
+    "name" : "Razlog dokumenta",
+    "presentationColumns" : [ {
+      "name" : "Razlog Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_RAZLOG_DOK.RAZLOG"
+    }, {
+      "name" : "Opis Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_RAZLOG_DOK.OPIS"
+    }, {
+      "name" : "Indikator Vazenja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_RAZLOG_DOK.IND_VAL"
+    } ]
+  }
+}

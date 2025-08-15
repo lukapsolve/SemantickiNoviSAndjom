@@ -1,0 +1,135 @@
+{
+  "presentationTable" : {
+    "name" : "Artikl",
+    "presentationColumns" : [ {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.SIFRA ARTIKLA"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.NAZIV ARTIKLA"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.MALOPRODAJNI RABAT"
+    }, {
+      "name" : "Sifra Proizvoda",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.SIFPROIZ"
+    }, {
+      "name" : "IND VAL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.IND VAL"
+    }, {
+      "name" : "IND KLAS",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.INT KLAS"
+    }, {
+      "name" : "Visina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.VISINA"
+    }, {
+      "name" : "SIrina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.SIRINA"
+    }, {
+      "name" : "Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DULJINA"
+    }, {
+      "name" : "Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.TEZINA"
+    }, {
+      "name" : "CARTARST",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CARTARST"
+    }, {
+      "name" : "Indikator Analize",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.IND ANALIZE"
+    }, {
+      "name" : "Tezina Netto",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.TEZINA NETTO"
+    }, {
+      "name" : "Kom Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.KOM NAZIV"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.POVRATNA NAKNADA"
+    }, {
+      "name" : "Datum Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DATUM AKTIVACIJE"
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DATUM PRVE AKTIVACIJE"
+    }, {
+      "name" : "Source ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.ID SOURCE"
+    }, {
+      "name" : "Cel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEL DULJINA"
+    }, {
+      "name" : "Cel Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEL SIRINA"
+    }, {
+      "name" : "Cel VIsina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEL VISINA"
+    }, {
+      "name" : "Cel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEL TEZINA"
+    }, {
+      "name" : "Cel Koeficient",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEL KOEFICIJENT"
+    }, {
+      "name" : "Skupno Pakiranje",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.SKUPNO PAKIRANJE"
+    }, {
+      "name" : "Bel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BEL DULJINA"
+    }, {
+      "name" : "Bel Sifira",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BEL SIRINA"
+    }, {
+      "name" : "Bel Visina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BEL VISINA"
+    }, {
+      "name" : "Bel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BEL TEZINA"
+    }, {
+      "name" : "Bel Koeficient",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BEL KOLEFICIJENT"
+    }, {
+      "name" : "Prim Dob Part",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.PRIM DOB PART"
+    }, {
+      "name" : "PRIM DOB DMJ",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.PRIM DOB DMJ"
+    }, {
+      "name" : "Bar Kod",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.BARKOD"
+    }, {
+      "name" : "Kataloski",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.KATALOŠKI"
+    }, {
+      "name" : "Cezih",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.CEZIH"
+    }, {
+      "name" : "ISO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.ISO"
+    }, {
+      "name" : "Oznaka Ostalo",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.OZNAKA OSTALO"
+    }, {
+      "name" : "PDV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.PDV"
+    }, {
+      "name" : "Validan Od",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.VALID FROM"
+    }, {
+      "name" : "Validan Do",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.VALID TO"
+    }, {
+      "name" : "Je Trenutan",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.IS CURRENT"
+    }, {
+      "name" : "Dovaljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DOVALJAČKA CIJENA"
+    }, {
+      "name" : "Datum Od - Dovaljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DATUM OD"
+    }, {
+      "name" : "Datum Do - Dovaljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D ARTIKL.DATUM DO"
+    } ]
+  }
+}

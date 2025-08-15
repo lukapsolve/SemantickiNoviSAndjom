@@ -1,0 +1,231 @@
+{
+  "presentationTable" : {
+    "name" : "V D DETALJI ARTIKLA",
+    "presentationColumns" : [ {
+      "name" : "ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ARTIKL ID"
+    }, {
+      "name" : "SVOJSTVA ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.SVOJSTVA ARTIKL ID"
+    }, {
+      "name" : "SIFRA ARTIKL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.SIFRA ARTIKL"
+    }, {
+      "name" : "NAZIV ARTIKL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.NAZIV ARTIKL"
+    }, {
+      "name" : "MALOPRODAJNI RABAT",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.MALOPRODAJNI RABAT"
+    }, {
+      "name" : "SIFPROIZ",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.SIFPROIZ"
+    }, {
+      "name" : "IND VAL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.IND VAL"
+    }, {
+      "name" : "INT KLAS",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.INT KLAS"
+    }, {
+      "name" : "VISINA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.VISINA"
+    }, {
+      "name" : "SIRINA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.SIRINA"
+    }, {
+      "name" : "DULJINA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DULJINA"
+    }, {
+      "name" : "TEZINA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.TEZINA"
+    }, {
+      "name" : "CARTARST",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.CARTARST"
+    }, {
+      "name" : "IND ANALIZE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.IND ANALIZE"
+    }, {
+      "name" : "TEZINA NETTO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.TEZINA NETTO"
+    }, {
+      "name" : "KOM NAZIV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.KOM NAZIV"
+    }, {
+      "name" : "POVRATNA NAKNADA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.POVRATNA NAKNADA"
+    }, {
+      "name" : "DATUM AKTIVACIJE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DATUM AKTIVACIJE"
+    }, {
+      "name" : "DATUM PRVE AKTIVACIJE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DATUM PRVE AKTIVACIJE"
+    }, {
+      "name" : "ID SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ID SOURCE"
+    }, {
+      "name" : "AD1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.AD1"
+    }, {
+      "name" : "AD2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.AD2"
+    }, {
+      "name" : "BC1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.BC1"
+    }, {
+      "name" : "BC2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.BC2"
+    }, {
+      "name" : "BOX1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.BOX1"
+    }, {
+      "name" : "BOX2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.BOX2"
+    }, {
+      "name" : "CILIN1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.CILIN1"
+    }, {
+      "name" : "CILIN2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.CILIN2"
+    }, {
+      "name" : "CM21",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.CM21"
+    }, {
+      "name" : "CM22",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.CM22"
+    }, {
+      "name" : "DIOP1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DIOP1"
+    }, {
+      "name" : "DIOP2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DIOP2"
+    }, {
+      "name" : "DOC1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DOC1"
+    }, {
+      "name" : "DOC2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DOC2"
+    }, {
+      "name" : "DP1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DP1"
+    }, {
+      "name" : "DP2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.DP2"
+    }, {
+      "name" : "GR1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.GR1"
+    }, {
+      "name" : "GR2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.GR2"
+    }, {
+      "name" : "HM1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.HM1"
+    }, {
+      "name" : "HM2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.HM2"
+    }, {
+      "name" : "JJVC1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC1"
+    }, {
+      "name" : "JJVC2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC2"
+    }, {
+      "name" : "JJVC S1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC S1"
+    }, {
+      "name" : "JJVC S2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC S2"
+    }, {
+      "name" : "JJVC T1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC T1"
+    }, {
+      "name" : "JJVC T2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.JJVC T2"
+    }, {
+      "name" : "KOEF1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.KOEF1"
+    }, {
+      "name" : "KOEF2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.KOEF2"
+    }, {
+      "name" : "KOM1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.KOM1"
+    }, {
+      "name" : "KOM2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.KOM2"
+    }, {
+      "name" : "LOGISTICKA GRUPA1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.LOGISTICKA GRUPA1"
+    }, {
+      "name" : "LOGISTICKA GRUPA2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.LOGISTICKA GRUPA2"
+    }, {
+      "name" : "ML1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ML1"
+    }, {
+      "name" : "ML2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ML2"
+    }, {
+      "name" : "OS1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.OS1"
+    }, {
+      "name" : "OS2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.OS2"
+    }, {
+      "name" : "PROMJER1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.PROMJER1"
+    }, {
+      "name" : "PROMJER2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.PROMJER2"
+    }, {
+      "name" : "REG1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.REG1"
+    }, {
+      "name" : "REG2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.REG2"
+    }, {
+      "name" : "RJ1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.RJ1"
+    }, {
+      "name" : "RJ2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.RJ2"
+    }, {
+      "name" : "TEMP SKLAD1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.TEMP SKLAD1"
+    }, {
+      "name" : "TEMP SKLAD2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.TEMP SKLAD2"
+    }, {
+      "name" : "UZORAK1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.UZORAK1"
+    }, {
+      "name" : "UZORAK2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.UZORAK2"
+    }, {
+      "name" : "VOLUMEN1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.VOLUMEN1"
+    }, {
+      "name" : "VOLUMEN2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.VOLUMEN2"
+    }, {
+      "name" : "WEB SHOP1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.WEB SHOP1"
+    }, {
+      "name" : "WEB SHOP2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.WEB SHOP2"
+    }, {
+      "name" : "ZP1",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ZP1"
+    }, {
+      "name" : "ZP2",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.ZP2"
+    }, {
+      "name" : "VALID FROM",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.VALID FROM"
+    }, {
+      "name" : "VALID TO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.VALID TO"
+    }, {
+      "name" : "IS CURRENT",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA.IS CURRENT"
+    } ]
+  }
+}

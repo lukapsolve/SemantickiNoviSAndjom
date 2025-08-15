@@ -1,0 +1,162 @@
+{
+  "physicalTable" : {
+    "name" : "V_B_CJENOVNICI",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SIFRA_ARTIKLA",
+      "dataType" : "VARCHAR",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "NAZIV_ARTIKLA",
+      "dataType" : "VARCHAR",
+      "length" : 60,
+      "nullable" : true
+    }, {
+      "name" : "MALOPRODAJNI_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KLASA_DOBAVLJAC_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "CIJENA_VPC",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_CP",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_CP",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DOBAVLJACKA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_CN",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_CN",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_CP_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_CN_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_UN_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_UN_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_UN",
+      "dataType" : "TIMESTAMP",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_OD_UN",
+      "dataType" : "TIMESTAMP",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_VALID_TO",
+      "dataType" : "TIMESTAMP",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_VALID_FROM",
+      "dataType" : "TIMESTAMP",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_VALID_FROM_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_VALID_TO_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "FINANSIJSKI_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_CN_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DO_CP_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_VRSTA_ARTIKLA",
+      "useJoinExpression" : true,
+      "joinExpression" : {
+        "expressionTemplate" : "%1 = %2",
+        "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.KLASA_DOBAVLJAC_ID", "physicalColumn:OKTAL.DWH.V_D_VRSTA_ARTIKLA.KLASA_DOBAVLJAC_ID" ]
+      },
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_F_PRODAJA",
+      "useJoinExpression" : true,
+      "joinExpression" : {
+        "expressionTemplate" : "%1 = %2",
+        "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.ARTIKL_ID", "physicalColumn:OKTAL.DWH.V_F_PRODAJA.ARTIKL_ID" ]
+      },
+      "joinType" : "LEFT_OUTER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    } ]
+  }
+}

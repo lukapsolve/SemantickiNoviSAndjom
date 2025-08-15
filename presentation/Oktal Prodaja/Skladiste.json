@@ -1,0 +1,39 @@
+{
+  "presentationTable" : {
+    "name" : "Skladiste",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.VLASNIK"
+    }, {
+      "name" : "Sifra Skladista",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.SIFSKL"
+    }, {
+      "name" : "Mjesto Troska",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.MJTROSKA"
+    }, {
+      "name" : "Naziv Skladista",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.NAZSKL"
+    }, {
+      "name" : "Oznaka Tran",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.OZN_TRAN"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.ULICA"
+    }, {
+      "name" : "Telefon",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.FAX"
+    }, {
+      "name" : "Indikator Cijene",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.IND_CIJENE"
+    }, {
+      "name" : "Cent Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_SKLADISTE.CENT_CJEN"
+    } ]
+  }
+}

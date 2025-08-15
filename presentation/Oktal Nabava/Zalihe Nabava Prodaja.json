@@ -1,0 +1,45 @@
+{
+  "presentationTable" : {
+    "name" : "Zalihe Nabava Prodaja",
+    "presentationColumns" : [ {
+      "name" : "DATE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.DATE ID"
+    }, {
+      "name" : "TVRTKA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.TVRTKA ID"
+    }, {
+      "name" : "SKLADISTE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.SKLADISTE ID"
+    }, {
+      "name" : "ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.ARTIKL ID"
+    }, {
+      "name" : "KLASA DOBAVLJAC ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.KLASA DOBAVLJAC ID"
+    }, {
+      "name" : "STVARNA ZALIHA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.STVARNA ZALIHA"
+    }, {
+      "name" : "REALIZIRANA KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.REALIZIRANA KOLICINA"
+    }, {
+      "name" : "JEDINICNA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.JEDINICNA CIJENA"
+    }, {
+      "name" : "JEDINICNA CIJENA EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.JEDINICNA CIJENA EXT"
+    }, {
+      "name" : "PRODATA KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.PRODATA KOLICINA"
+    }, {
+      "name" : "FAKTURNA VRIJEDNOST",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.FAKTURNA VRIJEDNOST"
+    }, {
+      "name" : "PRODAJNA VPC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.PRODAJNA VPC"
+    }, {
+      "name" : "VPC CJENIK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE NABAVA PRODAJA.VPC CJENIK"
+    } ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "presentationTable" : {
+    "name" : "Detalji Artikla",
+    "presentationColumns" : [ {
+      "name" : "Artikl ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ARTIKL_ID"
+    }, {
+      "name" : "Svojstva Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.SVOJSTVA_ARTIKL_ID"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.SIFRA_ARTIKL"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.NAZIV_ARTIKL"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.MALOPRODAJNI_RABAT"
+    }, {
+      "name" : "Sifra proizvoda",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.SIFPROIZ"
+    }, {
+      "name" : "Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.VISINA"
+    }, {
+      "name" : "Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.SIRINA"
+    }, {
+      "name" : "Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DULJINA"
+    }, {
+      "name" : "Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.TEZINA"
+    }, {
+      "name" : "CARTARST",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.CARTARST"
+    }, {
+      "name" : "IND ANALIZE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.IND_ANALIZE"
+    }, {
+      "name" : "Tezina Neto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.TEZINA_NETTO"
+    }, {
+      "name" : "Kom Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.KOM_NAZIV"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.POVRATNA_NAKNADA"
+    }, {
+      "name" : "Datum Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DATUM_AKTIVACIJE"
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DATUM_PRVE_AKTIVACIJE"
+    }, {
+      "name" : "Source ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ID_SOURCE"
+    }, {
+      "name" : "AD1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.AD1"
+    }, {
+      "name" : "AD2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.AD2"
+    }, {
+      "name" : "BC1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.BC1"
+    }, {
+      "name" : "BC2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.BC2"
+    }, {
+      "name" : "BOX1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.BOX1"
+    }, {
+      "name" : "BOX2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.BOX2"
+    }, {
+      "name" : "CILIN1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.CILIN1"
+    }, {
+      "name" : "CILIN2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.CILIN2"
+    }, {
+      "name" : "CM21",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.CM21"
+    }, {
+      "name" : "CM22",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.CM22"
+    }, {
+      "name" : "DIOP1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DIOP1"
+    }, {
+      "name" : "DIOP2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DIOP2"
+    }, {
+      "name" : "DOC1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DOC1"
+    }, {
+      "name" : "DOC2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DOC2"
+    }, {
+      "name" : "DP1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DP1"
+    }, {
+      "name" : "DP2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.DP2"
+    }, {
+      "name" : "GR1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.GR1"
+    }, {
+      "name" : "GR2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.GR2"
+    }, {
+      "name" : "HM1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.HM1"
+    }, {
+      "name" : "HM2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.HM2"
+    }, {
+      "name" : "JJVC1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC1"
+    }, {
+      "name" : "JJVC2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC2"
+    }, {
+      "name" : "JJVC_S1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC_S1"
+    }, {
+      "name" : "JJVC_S2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC_S2"
+    }, {
+      "name" : "JJVC_T1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC_T1"
+    }, {
+      "name" : "JJVC_T2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.JJVC_T2"
+    }, {
+      "name" : "KOEF1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.KOEF1"
+    }, {
+      "name" : "KOEF2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.KOEF2"
+    }, {
+      "name" : "KOM1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.KOM1"
+    }, {
+      "name" : "KOM2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.KOM2"
+    }, {
+      "name" : "LOGISTICKA_GRUPA1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.LOGISTICKA_GRUPA1"
+    }, {
+      "name" : "LOGISTICKA_GRUPA2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.LOGISTICKA_GRUPA2"
+    }, {
+      "name" : "ML1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ML1"
+    }, {
+      "name" : "ML2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ML2"
+    }, {
+      "name" : "OS1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.OS1"
+    }, {
+      "name" : "OS2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.OS2"
+    }, {
+      "name" : "PROMJER1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.PROMJER1"
+    }, {
+      "name" : "PROMJER2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.PROMJER2"
+    }, {
+      "name" : "REG1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.REG1"
+    }, {
+      "name" : "REG2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.REG2"
+    }, {
+      "name" : "RJ1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.RJ1"
+    }, {
+      "name" : "RJ2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.RJ2"
+    }, {
+      "name" : "Temperatura 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.TEMP_SKLAD1"
+    }, {
+      "name" : "Temperatura 2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.TEMP_SKLAD2"
+    }, {
+      "name" : "UZORAK1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.UZORAK1"
+    }, {
+      "name" : "UZORAK2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.UZORAK2"
+    }, {
+      "name" : "VOLUMEN1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.VOLUMEN1"
+    }, {
+      "name" : "VOLUMEN2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.VOLUMEN2"
+    }, {
+      "name" : "WEB_SHOP1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.WEB_SHOP1"
+    }, {
+      "name" : "WEB_SHOP2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.WEB_SHOP2"
+    }, {
+      "name" : "ZP1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ZP1"
+    }, {
+      "name" : "ZP2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.ZP2"
+    }, {
+      "name" : "VALID_FROM",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.VALID_FROM"
+    }, {
+      "name" : "VALID_TO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.VALID_TO"
+    }, {
+      "name" : "IS_CURRENT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DETALJI_ARTIKLA.IS_CURRENT"
+    } ]
+  }
+}

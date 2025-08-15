@@ -1,0 +1,21 @@
+{
+  "presentationTable" : {
+    "name" : "Tip dokumenta",
+    "presentationColumns" : [ {
+      "name" : "Tip",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D Tip Dok.Tip"
+    }, {
+      "name" : "Vrsta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D Tip Dok.Vrsta"
+    }, {
+      "name" : "Nacin",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D Tip Dok.Nacin"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D Tip Dok.Naziv"
+    }, {
+      "name" : "Tip Sifra",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D Tip Dok.Id Source"
+    } ]
+  }
+}

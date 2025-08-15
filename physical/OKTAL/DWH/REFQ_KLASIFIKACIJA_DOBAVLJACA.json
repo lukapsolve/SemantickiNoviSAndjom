@@ -1,0 +1,42 @@
+{
+  "physicalTable" : {
+    "name" : "REFQ_KLASIFIKACIJA_DOBAVLJACA",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "GRUPA",
+      "dataType" : "VARCHAR",
+      "length" : 57,
+      "nullable" : true
+    }, {
+      "name" : "DOBAVLJAC",
+      "dataType" : "VARCHAR",
+      "length" : 60,
+      "nullable" : true
+    }, {
+      "name" : "RBR",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RED",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "TIMESTAMP",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NAZIV",
+      "dataType" : "VARCHAR",
+      "length" : 180,
+      "nullable" : true
+    }, {
+      "name" : "OZNAKA",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    } ]
+  }
+}

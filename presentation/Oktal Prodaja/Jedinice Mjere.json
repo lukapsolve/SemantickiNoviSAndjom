@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "Jedinice Mjere",
+    "presentationColumns" : [ {
+      "name" : "Jedinica Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.JEDINICA MJERE"
+    }, {
+      "name" : "Oznaka Mjerne Jedinice",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.OZNAKA"
+    }, {
+      "name" : "Naziv Mjerne Jedinice",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.NAZIV"
+    }, {
+      "name" : "Osnovna Jedinica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.OSNJED"
+    }, {
+      "name" : "Omjer",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.OMJER"
+    }, {
+      "name" : "Indikator Jedinice Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D JEDINICE MJERE.INDVAL"
+    } ]
+  }
+}

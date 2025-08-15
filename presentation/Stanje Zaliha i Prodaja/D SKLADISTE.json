@@ -1,0 +1,138 @@
+{
+  "presentationTable" : {
+    "name" : "D SKLADISTE",
+    "presentationColumns" : [ {
+      "name" : "SKLADISTE ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.SKLADISTE ID"
+    }, {
+      "name" : "VLASNIK",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.VLASNIK"
+    }, {
+      "name" : "SIFSKL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.SIFSKL"
+    }, {
+      "name" : "MJTROSKA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.MJTROSKA"
+    }, {
+      "name" : "NAZSKL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.NAZSKL"
+    }, {
+      "name" : "OZN TRAN",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.OZN TRAN"
+    }, {
+      "name" : "MJESTO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.MJESTO"
+    }, {
+      "name" : "ULICA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.ULICA"
+    }, {
+      "name" : "PHONE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.PHONE"
+    }, {
+      "name" : "FAX",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.FAX"
+    }, {
+      "name" : "IND CIJENE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND CIJENE"
+    }, {
+      "name" : "CENT CJEN",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.CENT CJEN"
+    }, {
+      "name" : "IND NEGZAL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND NEGZAL"
+    }, {
+      "name" : "IND OTP",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND OTP"
+    }, {
+      "name" : "IND ZABCIJ",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND ZABCIJ"
+    }, {
+      "name" : "IND REZERV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND REZERV"
+    }, {
+      "name" : "IND VM",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND VM"
+    }, {
+      "name" : "IND VAL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND VAL"
+    }, {
+      "name" : "LOGNAME",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.LOGNAME"
+    }, {
+      "name" : "BR CARODOB",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.BR CARODOB"
+    }, {
+      "name" : "VL STRUKT",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.VL STRUKT"
+    }, {
+      "name" : "OSN TRG",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.OSN TRG"
+    }, {
+      "name" : "IND ANALIZE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND ANALIZE"
+    }, {
+      "name" : "ATRIBUTNO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.ATRIBUTNO"
+    }, {
+      "name" : "AUTOMATIZAM IZDAVANJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.AUTOMATIZAM IZDAVANJA"
+    }, {
+      "name" : "PRACENJE REZERVACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.PRACENJE REZERVACIJA"
+    }, {
+      "name" : "ALT SIFSKL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.ALT SIFSKL"
+    }, {
+      "name" : "CREATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.CREATED BY"
+    }, {
+      "name" : "CREATION DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.CREATION DATE"
+    }, {
+      "name" : "LAST UPDATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.LAST UPDATED BY"
+    }, {
+      "name" : "LAST UPDATE DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.LAST UPDATE DATE"
+    }, {
+      "name" : "IND FAKTURIRANJE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND FAKTURIRANJE"
+    }, {
+      "name" : "IND NAR",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND NAR"
+    }, {
+      "name" : "IND OTPR KOMERC PAK",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND OTPR KOMERC PAK"
+    }, {
+      "name" : "IND KOMP",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND KOMP"
+    }, {
+      "name" : "IND NABAVE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND NABAVE"
+    }, {
+      "name" : "IND AUT",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND AUT"
+    }, {
+      "name" : "PRIORITET",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.PRIORITET"
+    }, {
+      "name" : "IND AMBUL",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND AMBUL"
+    }, {
+      "name" : "IND SUSTAV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IND SUSTAV"
+    }, {
+      "name" : "ID SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.ID SOURCE"
+    }, {
+      "name" : "VALID FROM",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.VALID FROM"
+    }, {
+      "name" : "VALID TO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.VALID TO"
+    }, {
+      "name" : "IS CURRENT",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D SKLADISTE.IS CURRENT"
+    } ]
+  }
+}

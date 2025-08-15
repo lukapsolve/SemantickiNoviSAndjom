@@ -1,0 +1,66 @@
+{
+  "presentationTable" : {
+    "name" : "Vrsta artikla",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.VLASNIK"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.SIFRA ARTIKLA"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NAZIV ARTIKLA"
+    }, {
+      "name" : "Sifra Klasifikacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.SIFRA KLASIFIKACIJA"
+    }, {
+      "name" : "Naziv Klasifikacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NAZIV KLASIFIKACIJA"
+    }, {
+      "name" : "Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.OZNAKA"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NAZIV"
+    }, {
+      "name" : "Nadr Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NADR OZNAKA"
+    }, {
+      "name" : "Nadr Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NADR NAZIV"
+    }, {
+      "name" : "Sifra Dobavljaca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.SIFRA DOBAVLJAC"
+    }, {
+      "name" : "Naziv Dobavljaca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.NAZIV DOBAVLJAC"
+    }, {
+      "name" : "Artikl Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.ARTIKL DATUM OD"
+    }, {
+      "name" : "Artikl Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.ARTIKL DATUM DO"
+    }, {
+      "name" : "Klasifikacija Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM OD"
+    }, {
+      "name" : "Klasifikacija Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM DO"
+    }, {
+      "name" : "Oznaka Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.Oznaka naziv"
+    }, {
+      "name" : "Redni Broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.Rbr"
+    }, {
+      "name" : "Red",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.Red"
+    }, {
+      "name" : "Refq Dobavljac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.Rfq Dobavljac"
+    }, {
+      "name" : "Refq Grupa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D VRSTA ARTIKLA.Rfq Grupa"
+    } ]
+  }
+}

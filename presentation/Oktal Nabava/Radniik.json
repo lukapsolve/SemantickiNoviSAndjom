@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "Radniik",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.VLASNIK"
+    }, {
+      "name" : "Matbr",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.MATBR"
+    }, {
+      "name" : "JMBG",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.JMBG"
+    }, {
+      "name" : "Prezime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.PREZIME"
+    }, {
+      "name" : "Ime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.IME"
+    }, {
+      "name" : "Ime i Prezime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_RADNIK.PREZ_IME"
+    } ]
+  }
+}

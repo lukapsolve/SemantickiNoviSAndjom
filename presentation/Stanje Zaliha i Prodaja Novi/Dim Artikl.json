@@ -1,0 +1,145 @@
+{
+  "presentationTable" : {
+    "name" : "Dim Artikl",
+    "presentationColumns" : [ {
+      "name" : "Artikl Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Artikl Id"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifra Artikla"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Naziv Artikla"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Maloprodajni Rabat"
+    }, {
+      "name" : "Sifproiz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifproiz"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Ind Val"
+    }, {
+      "name" : "Int Klas",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Int Klas"
+    }, {
+      "name" : "Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Visina"
+    }, {
+      "name" : "Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Sirina"
+    }, {
+      "name" : "Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Duljina"
+    }, {
+      "name" : "Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Tezina"
+    }, {
+      "name" : "Cartarst",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cartarst"
+    }, {
+      "name" : "Ind Analize",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Ind Analize"
+    }, {
+      "name" : "Tezina Netto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Tezina Netto"
+    }, {
+      "name" : "Kom Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Kom Naziv"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Povratna Naknada"
+    }, {
+      "name" : "Datum Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Datum Aktivacije"
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Datum Prve Aktivacije"
+    }, {
+      "name" : "Id Source",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Id Source"
+    }, {
+      "name" : "Cel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cel Duljina"
+    }, {
+      "name" : "Cel Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cel Sirina"
+    }, {
+      "name" : "Cel Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cel Visina"
+    }, {
+      "name" : "Cel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cel Tezina"
+    }, {
+      "name" : "Cel Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cel Koeficijent"
+    }, {
+      "name" : "Skupno Pakiranje",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Skupno Pakiranje"
+    }, {
+      "name" : "Bel Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Bel Duljina"
+    }, {
+      "name" : "Bel Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Bel Sirina"
+    }, {
+      "name" : "Bel Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Bel Visina"
+    }, {
+      "name" : "Bel Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Bel Tezina"
+    }, {
+      "name" : "Bel Koleficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Bel Koleficijent"
+    }, {
+      "name" : "Prim Dob Part",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Prim Dob Part"
+    }, {
+      "name" : "Prim Dob Dmj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Prim Dob Dmj"
+    }, {
+      "name" : "Barkod",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Barkod"
+    }, {
+      "name" : "Kataloski",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Kataloski"
+    }, {
+      "name" : "Cezih",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Cezih"
+    }, {
+      "name" : "Iso",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Iso"
+    }, {
+      "name" : "Oznaka Ostalo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Oznaka Ostalo"
+    }, {
+      "name" : "Pdv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Pdv"
+    }, {
+      "name" : "Valid From",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Valid From"
+    }, {
+      "name" : "Valid To",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Valid To"
+    }, {
+      "name" : "Is Current",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Is Current"
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl",
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Total"
+      }, {
+        "name" : "Sifra Proizvoda",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifra Proizvoda",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifproiz"
+      }, {
+        "name" : "Detail",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Artikl.Detail Proizvoda",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Artikl.Sifra Artikla"
+      } ]
+    } ]
+  }
+}

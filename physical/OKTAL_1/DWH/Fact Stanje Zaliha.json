@@ -1,0 +1,26 @@
+{
+  "physicalTable": {
+    "name": "Fact Stanje Zaliha",
+    "sourceTable": "physicalTable:OKTAL_1.DWH.F_STANJE_ZALIHA",
+    "caching": {
+      "enable": true
+    },
+    "joins": [      {
+        "rightTable": "physicalTable:OKTAL_1.DWH.Dim Artikl",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:OKTAL_1.DWH.Fact Stanje Zaliha.ARTIKL_ID",
+            "rightColumn": "physicalColumn:OKTAL_1.DWH.Dim Artikl.ARTIKL_ID"
+          }
+        ]
+      },
+      {
+        "rightTable": "physicalTable:OKTAL_1.DWH.Dim Date",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:OKTAL_1.DWH.Fact Stanje Zaliha.DATE_ID",
+            "rightColumn": "physicalColumn:OKTAL_1.DWH.Dim Date.DATE_ID"
+          }
+        ]
+      }
+    ]
+  }
+}

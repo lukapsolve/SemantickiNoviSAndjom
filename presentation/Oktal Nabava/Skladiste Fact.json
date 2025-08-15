@@ -1,0 +1,90 @@
+{
+  "presentationTable" : {
+    "name" : "Skladiste Fact",
+    "presentationColumns" : [ {
+      "name" : "Source ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ID_SOURCE"
+    }, {
+      "name" : "Vlasnik ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ID_VLASNIK"
+    }, {
+      "name" : "Datum ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.DATE_ID"
+    }, {
+      "name" : "Partner ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.PARTNER_ID"
+    }, {
+      "name" : "Dostavno Mjesto ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.DOSTAVNO_MJESTO_ID"
+    }, {
+      "name" : "Mjesto Troska ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.MJ_TROSKA_ID"
+    }, {
+      "name" : "Radnik ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.RADNIK_ID"
+    }, {
+      "name" : "Vrsta Dokumenta ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.VRSTA_DOKUMENTA_ID"
+    }, {
+      "name" : "Podvrsta Dokumenta ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.PODVRSTA_DOKUMENTA_ID"
+    }, {
+      "name" : "Skladiste ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.SKLADISTE_ID"
+    }, {
+      "name" : "Razlog Dokumenta ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.RAZLOG_DOKUMENTA_ID"
+    }, {
+      "name" : "Jedinica Mjere ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.JEDINICE_MJERE_ID"
+    }, {
+      "name" : "Artikl ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ARTIKL_ID"
+    }, {
+      "name" : "Datum Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.STATUS_DATUM"
+    }, {
+      "name" : "Odredisno Skladiste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ODREDISNO_SKLADISTE"
+    }, {
+      "name" : "BRDOK EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.BRDOK_EXT"
+    }, {
+      "name" : "Dokument Veze",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.DOKUMENT_VEZE"
+    }, {
+      "name" : "Dokument INIC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.DOKUMENT_INIC"
+    }, {
+      "name" : "Serija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.SERIJA"
+    }, {
+      "name" : "Rok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ROK"
+    }, {
+      "name" : "Naruceno Ulaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.NARUCENO_ULAZ"
+    }, {
+      "name" : "Zahtjev Ulaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ZAHTJEV_ULAZ"
+    }, {
+      "name" : "Kolicina Ulaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.KOL_ULAZ"
+    }, {
+      "name" : "Naruceno Izlaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.NARUCENO_IZLAZ"
+    }, {
+      "name" : "Zahtjev Izlaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.ZAHTJEV_IZLAZ"
+    }, {
+      "name" : "Kolicina Izlaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.KOL_IZLAZ"
+    }, {
+      "name" : "Nabavna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.NABAVNA_CIJENA"
+    }, {
+      "name" : "Nabavna Vrijednost Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F_SKLADISTE.NABAVNA_VRIJEDNOST_ARTIKL"
+    } ]
+  }
+}

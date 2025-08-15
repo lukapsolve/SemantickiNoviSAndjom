@@ -1,0 +1,18 @@
+{
+  "presentationTable" : {
+    "name" : "Refq",
+    "presentationColumns" : [ {
+      "name" : "ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D REFQ.ID"
+    }, {
+      "name" : "Last Update Date",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D REFQ.LAST UPDATE DATE"
+    }, {
+      "name" : "Sifra Nabavna Organizacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D REFQ.SIFRA NABAVNA ORGANIZACIJA"
+    }, {
+      "name" : "Naziv Nabavna Organizacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D REFQ.NAZIV NABAVNA ORGANIZACIJA"
+    } ]
+  }
+}

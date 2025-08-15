@@ -1,0 +1,39 @@
+{
+  "presentationTable" : {
+    "name" : "Mjesto Troska",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.VLASNIK"
+    }, {
+      "name" : "Sifra Mjesta Troska",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.MJESTO TROSKA SIFRA"
+    }, {
+      "name" : "Organizaciona Jedinica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.ORGANIZACIONA JEDINICA"
+    }, {
+      "name" : "Naziv Mjesta Torska",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.MJESTO TROSKA NAZIV"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.ULICA"
+    }, {
+      "name" : "Telefon",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.FAX"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.REGIJA"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.INDVAL"
+    }, {
+      "name" : "Sifra Nad",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D MJESTO TROSKA.SIFRA NAD"
+    } ]
+  }
+}

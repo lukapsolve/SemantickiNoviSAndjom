@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "V F PROD 05",
+    "presentationColumns" : [ {
+      "name" : "ID PARTNER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.ID PARTNER"
+    }, {
+      "name" : "ROK TRAJANJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.ROK TRAJANJA"
+    }, {
+      "name" : "SERIJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.SERIJA"
+    }, {
+      "name" : "ID ARTIKLA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.ID ARTIKLA"
+    }, {
+      "name" : "KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.KOLICINA"
+    }, {
+      "name" : "ID DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V F PROD 05.ID DATE"
+    } ]
+  }
+}

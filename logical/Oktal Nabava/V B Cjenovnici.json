@@ -1,0 +1,376 @@
+{
+  "logicalTable" : {
+    "name" : "V B Cjenovnici",
+    "type" : "FACT",
+    "logicalColumns" : [ {
+      "name" : "Artikl Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Sifra Artikla",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.SIFRA_ARTIKLA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Naziv Artikla",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.NAZIV_ARTIKLA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.MALOPRODAJNI_RABAT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Klasa Dobavljac Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.KLASA_DOBAVLJAC_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cijena Vpc",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.CIJENA_VPC" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Cp",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_CP" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Cp",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_CP" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.PARTNER_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dobavljacka Cijena",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DOBAVLJACKA_CIJENA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Cn",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_CN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Cn",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_CN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Un",
+      "dataType" : "TIMESTAMP",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_UN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Un Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_UN_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Un",
+      "dataType" : "TIMESTAMP",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_UN" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Un Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_UN_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Valid To",
+      "dataType" : "TIMESTAMP",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.PARTNER_VALID_TO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Valid From",
+      "dataType" : "TIMESTAMP",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.PARTNER_VALID_FROM" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Valid From Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.PARTNER_VALID_FROM_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Partner Valid To Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.PARTNER_VALID_TO_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Finansijski Rabat",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.FINANSIJSKI_RABAT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Cn Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_CN_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Od Cp Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_OD_CP_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Cn Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_CN_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Do Cp Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "V_B_CJENOVNICI",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_B_CJENOVNICI.DATUM_DO_CP_ID" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "V_B_CJENOVNICI",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.V_B_CJENOVNICI" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "joins" : [ {
+      "rightTable" : "logicalTable:Oktal Nabava.D_ARTIKL",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "logicalTable:Oktal Nabava.V D VRSTA ARTIKLA",
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    } ]
+  }
+}

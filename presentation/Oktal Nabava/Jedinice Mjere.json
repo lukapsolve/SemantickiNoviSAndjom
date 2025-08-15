@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "Jedinice Mjere",
+    "presentationColumns" : [ {
+      "name" : "Jedinica Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.JEDMJER"
+    }, {
+      "name" : "Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.OZNAKA"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.NAZIV"
+    }, {
+      "name" : "Osnovna Jedinica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.OSNJED"
+    }, {
+      "name" : "Omjer",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.OMJER"
+    }, {
+      "name" : "INDVAL",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_JEDINICE_MJERE.INDVAL"
+    } ]
+  }
+}

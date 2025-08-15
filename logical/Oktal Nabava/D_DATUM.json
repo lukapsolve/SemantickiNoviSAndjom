@@ -1,0 +1,574 @@
+{
+  "logicalTable" : {
+    "name" : "D_DATUM",
+    "type" : "DIMENSION",
+    "primaryKey" : [ "DATEID" ],
+    "logicalColumns" : [ {
+      "name" : "DATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.DATE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHDAYNUMBER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_DAY_NUMBER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "YEARDAYNUMBER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.YEAR_DAY_NUMBER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHWORKDAYNUMBER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_WORK_DAY_NUMBER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WORKDAYINDICATOR",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WORK_DAY_INDICATOR" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "YEARWEEKNUMBER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.YEAR_WEEK_NUMBER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKBEGINDATE",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_BEGIN_DATE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKBEGINDATEID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_BEGIN_DATE_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "YEARID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.YEAR_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "YEARMONTHID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.YEAR_MONTH_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "FISCALYEARID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.FISCAL_YEAR_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHLASTDAYINDICATOR",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_LAST_DAY_INDICATOR" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHLASTWORKINGDAYINDICATOR",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_LAST_WORKING_DAY_INDICATOR" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKDAYNAME",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_DAY_NAME" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKDAYABBREVIATION",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_DAY_ABBREVIATION" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKDAYNAMEENGLISH",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_DAY_NAME_ENGLISH" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKDAYABBREVIATIONENGLISH",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_DAY_ABBREVIATION_ENGLISH" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "WEEKDAYID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.WEEK_DAY_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHNAME",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_NAME" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHABBREVIATION",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_ABBREVIATION" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHNAMEENGLISH",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_NAME_ENGLISH" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "MONTHABBREVIATIONENGLISH",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.MONTH_ABBREVIATION_ENGLISH" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "FISCALMONTHID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.FISCAL_MONTH_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "QUARTERID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.QUARTER_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "QUARTERNAME",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.QUARTER_NAME" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "QUARTERABBREVIATION",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.QUARTER_ABBREVIATION" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "FISCALQUARTERID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.FISCAL_QUARTER_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "DATECREATED",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.DATE_CREATED" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "DATEMODIFIED",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.DATE_MODIFIED" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "ETLCYCLEID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.ETL_CYCLE_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "NOTE",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.NOTE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "DATEID",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    }, {
+      "name" : "YEARWORKDAYNUMBER",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_DATUM",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_DATUM.YEAR_WORK_DAY_NUMBER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Day Detail"
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "D_DATUM",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.D_DATUM" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "hierarchyType" : "TIME",
+    "levelBasedHierarchy" : {
+      "defaultRootLevel" : "Total Time",
+      "logicalLevels" : [ {
+        "name" : "Total Time",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : true,
+        "disableAggregateToHigherLevel" : false
+      }, {
+        "name" : "Day Detail",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "DATEID" ],
+        "displayKey" : "DATEID",
+        "chronologicalKey" : [ "DATEID" ]
+      }, {
+        "name" : "Godina",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "YEARID" ],
+        "displayKey" : "YEARID",
+        "chronologicalKey" : [ "YEARID" ]
+      }, {
+        "name" : "Mjesec",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "MONTHID" ],
+        "displayKey" : "MONTHID",
+        "chronologicalKey" : [ "MONTHID" ]
+      }, {
+        "name" : "Kvartal",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "QUARTERID" ],
+        "displayKey" : "QUARTERID",
+        "chronologicalKey" : [ "QUARTERID" ]
+      } ],
+      "logicalHierarchies" : [ {
+        "name" : "H1",
+        "levels" : [ "Total Time", "Day Detail", "Godina", "Mjesec", "Kvartal" ]
+      } ]
+    }
+  }
+}

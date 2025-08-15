@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "V F NABAVA",
+    "presentationColumns" : [ {
+      "name" : "Datum Dostave",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.DATUM DOSTAVE"
+    }, {
+      "name" : "Ind Zakljucena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.IND ZAKLJUCENA"
+    }, {
+      "name" : "Indikator Realizacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.INDIKATOR REALIZACIJE"
+    }, {
+      "name" : "Brdok EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.BRDOK EXT"
+    }, {
+      "name" : "Broj Primke",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.BROJ PRIMKE"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.KOLICINA"
+    }, {
+      "name" : "Odobrena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.ODOBRENA KOLICINA"
+    }, {
+      "name" : "Potvrdjena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.POTVRDJENA KOLICINA"
+    }, {
+      "name" : "Realizirana Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.REALIZIRANA KOLICINA"
+    }, {
+      "name" : "Najavljena Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.NAJAVLJENA KOLICINA"
+    }, {
+      "name" : "Kolicina Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.KOLICINA RABAT"
+    }, {
+      "name" : "Kolicina Jedinice Mjere",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.KOLICINA JEDMJER"
+    }, {
+      "name" : "Jedinicna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.JEDINICNA CIJENA"
+    }, {
+      "name" : "Jedinicni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.JEDINICNI RABAT"
+    }, {
+      "name" : "Rabat Stopa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.RABAT STOPA"
+    }, {
+      "name" : "Jedinicna Cijena EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.JEDINICNA CIJENA EXT"
+    }, {
+      "name" : "Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.KOEFICIJENT"
+    }, {
+      "name" : "Iznos",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F NABAVA.IZNOS"
+    } ]
+  }
+}

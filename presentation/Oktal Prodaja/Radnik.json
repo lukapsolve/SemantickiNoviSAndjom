@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "Radnik",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.VLASNIK"
+    }, {
+      "name" : "MATBR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.MATBR"
+    }, {
+      "name" : "JMBG Radnika",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.JMBG"
+    }, {
+      "name" : "Prezime Radnika",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.PREZIME"
+    }, {
+      "name" : "Ime Radnika",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.IME"
+    }, {
+      "name" : "Naziv Radnika",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D RADNIK.CRO NAZIV"
+    } ]
+  }
+}

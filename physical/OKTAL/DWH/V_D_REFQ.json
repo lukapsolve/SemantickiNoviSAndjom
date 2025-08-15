@@ -1,0 +1,37 @@
+{
+  "physicalTable" : {
+    "name" : "V_D_REFQ",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SIFRA_NABAVNA_ORGANIZACIJA",
+      "dataType" : "VARCHAR",
+      "length" : 100,
+      "nullable" : true
+    }, {
+      "name" : "NAZIV_NABAVNA_ORGANIZACIJA",
+      "dataType" : "VARCHAR",
+      "length" : 100,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "ARTIKL_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "physicalTable" : {
+    "name" : "D_TIP_DOK",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "TIP_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TIP",
+      "dataType" : "VARCHAR",
+      "length" : 2,
+      "nullable" : true
+    }, {
+      "name" : "VRSTA",
+      "dataType" : "VARCHAR",
+      "length" : 3,
+      "nullable" : true
+    }, {
+      "name" : "NACIN",
+      "dataType" : "VARCHAR",
+      "length" : 3,
+      "nullable" : true
+    }, {
+      "name" : "NAZIV",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA1",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA2",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA3",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA4",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA5",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA6",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "GRUPA7",
+      "dataType" : "VARCHAR",
+      "length" : 79,
+      "nullable" : true
+    }, {
+      "name" : "ID_SOURCE",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "CREATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "CREATION_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "TIP_DOKUMENTA_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

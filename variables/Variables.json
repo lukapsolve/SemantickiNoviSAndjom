@@ -1,0 +1,21 @@
+{
+  "initBlock" : {
+    "name" : "Variables",
+    "type" : "GLOBAL",
+    "connectionPool" : "connectionPool:OKTAL.New Connection Pool_1",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT TO_CHAR(SYSDATE - 1, 'DD.MM.YYYY') AS sys FROM DUAL\n"
+    } ],
+    "variables" : [ {
+      "name" : "YESTERDAY",
+      "description" : "Prethodni dan"
+    } ],
+    "runSchedule" : {
+      "interval" : 5,
+      "intervalUnit" : "HOURS",
+      "startingOn" : "2025-07-29 11:40:00"
+    },
+    "disable" : false
+  }
+}

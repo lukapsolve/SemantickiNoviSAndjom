@@ -1,0 +1,75 @@
+{
+  "presentationTable" : {
+    "name" : "Dobavljac",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.VLASNIK"
+    }, {
+      "name" : "Sifra Dobavljaca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.SIFRA_PARTNER"
+    }, {
+      "name" : "Naziv Dobavljaca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.NAZIV_PARTNER"
+    }, {
+      "name" : "Puni Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.PUNI_NAZIV"
+    }, {
+      "name" : "OIB",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.OIB"
+    }, {
+      "name" : "VAT ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.VAT_ID"
+    }, {
+      "name" : "VAT ID 32",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.VAT_ID_3Z"
+    }, {
+      "name" : "Email",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.EMAIL"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.DRZAVA"
+    }, {
+      "name" : "IND VAL",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.IND_VAL"
+    }, {
+      "name" : "PREZ IME",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.PREZ_IME"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.ULICA"
+    }, {
+      "name" : "POBL",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.POBL"
+    }, {
+      "name" : "Telefonski broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.PHONE"
+    }, {
+      "name" : "FAX",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.FAX"
+    }, {
+      "name" : "VRSTA PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.VRST_PP"
+    }, {
+      "name" : "Naziv Vrst Vrsta PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.NAZ_VRST_VRSTA_PP"
+    }, {
+      "name" : "IND VAL PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.IND_VAL_PP"
+    }, {
+      "name" : "PTT Broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.PTT_BROJ"
+    }, {
+      "name" : "Naziv mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.NAZ_MJ"
+    }, {
+      "name" : "Grupacija 1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.GRUPACIJA1"
+    }, {
+      "name" : "Sifra - naziv dobavljaca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_DOBAVLJAC.Sifra - naziv dobavljaca"
+    } ]
+  }
+}

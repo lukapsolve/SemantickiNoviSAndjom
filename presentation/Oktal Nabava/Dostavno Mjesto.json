@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "Dostavno Mjesto",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.VLASNIK"
+    }, {
+      "name" : "Sifra Dostavnog mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.SIFRADM"
+    }, {
+      "name" : "Naziv Dostavnog mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.NAZIVDM"
+    }, {
+      "name" : "Adresa Dostavnog Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.ADRESA"
+    }, {
+      "name" : "PTT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.PTT"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.ULICA"
+    }, {
+      "name" : "Telefon",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.FAX"
+    }, {
+      "name" : "Dostavno Mjesto Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.DMAKTIVAN"
+    }, {
+      "name" : "Sifra Skladista",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.SIFSKL"
+    }, {
+      "name" : "INDTS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.INDTS"
+    }, {
+      "name" : "Klasa KP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.KLASAKP"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.REGIJA"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.DRZAVA"
+    }, {
+      "name" : "Komercijalist",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.KOMERCIJALIST"
+    }, {
+      "name" : "Komercijalist Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.KOMERCIJALISTAKTIVAN"
+    }, {
+      "name" : "Sifra Partnera",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DOSTAVNO_MJESTO.SIFRA PARTNERA"
+    } ]
+  }
+}

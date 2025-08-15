@@ -1,0 +1,81 @@
+{
+  "presentationTable" : {
+    "name" : "Cjenici",
+    "presentationColumns" : [ {
+      "name" : "Artikl Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Artikl Id"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Sifra Artikla"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Naziv Artikla"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Maloprodajni Rabat"
+    }, {
+      "name" : "Klasa Dobavljac Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Klasa Dobavljac Id"
+    }, {
+      "name" : "Cijena Vpc",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Cijena Vpc"
+    }, {
+      "name" : "Datum Od Cp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Cp"
+    }, {
+      "name" : "Datum Do Cp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Cp"
+    }, {
+      "name" : "Partner Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Partner Id"
+    }, {
+      "name" : "Dobavljacka Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Dobavljacka Cijena"
+    }, {
+      "name" : "Datum Od Cn",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Cn"
+    }, {
+      "name" : "Datum Do Cn",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Cn"
+    }, {
+      "name" : "Datum Do UN",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Un"
+    }, {
+      "name" : "Datum Do UN ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Un Id"
+    }, {
+      "name" : "Datum Od UN ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Un Id"
+    }, {
+      "name" : "Datum Od UN",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Un"
+    }, {
+      "name" : "Partner Valid From",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Partner Valid From"
+    }, {
+      "name" : "Partner Valid To",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Partner Valid To"
+    }, {
+      "name" : "Partner Valid From Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Partner Valid From Id"
+    }, {
+      "name" : "Partner Valid To Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Partner Valid To Id"
+    }, {
+      "name" : "Finansijski Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Finansijski Rabat"
+    }, {
+      "name" : "Datum Od Cp ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Cp Id"
+    }, {
+      "name" : "Datum Od Cn ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Od Cn Id"
+    }, {
+      "name" : "Datum Do Cn ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Cn Id"
+    }, {
+      "name" : "Datum Do Cp ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V B Cjenovnici.Datum Do Cp Id"
+    } ]
+  }
+}

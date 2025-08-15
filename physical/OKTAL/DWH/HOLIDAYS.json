@@ -1,0 +1,21 @@
+{
+  "physicalTable" : {
+    "name" : "HOLIDAYS",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "HOLIDAY_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : false
+    }, {
+      "name" : "HOLIDAY_NAME",
+      "dataType" : "VARCHAR",
+      "length" : 100,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

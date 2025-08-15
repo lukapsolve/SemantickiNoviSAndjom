@@ -1,0 +1,277 @@
+{
+  "physicalTable" : {
+    "name" : "F_NABAVA",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "TVRTKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "MJ_TROSKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PODVRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DOSTAVNO_MJESTO_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VALUTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SKLADISTE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICE_MJERE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM_DOSTAVE",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "IND_ZAKLJUCENA",
+      "dataType" : "VARCHAR",
+      "length" : 1,
+      "nullable" : true
+    }, {
+      "name" : "INDIKATOR_REALIZACIJE",
+      "dataType" : "VARCHAR",
+      "length" : 1,
+      "nullable" : true
+    }, {
+      "name" : "BRDOK_EXT",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "BROJ_PRIMKE",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ODOBRENA_KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "POTVRDJENA_KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "REALIZIRANA_KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NAJAVLJENA_KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOLICINA_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOLICINA_JEDMJER",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICNA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICNI_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RABAT_STOPA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICNA_CIJENA_EXT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOEFICIJENT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "IZNOS",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "CREATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "CREATION_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATED_BY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "LAST_UPDATE_DATE",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_UGOVORI_NAB",
+      "useJoinExpression" : true,
+      "joinExpression" : {
+        "expressionTemplate" : "%1 = %2 AND %3 BETWEEN %4 AND %5",
+        "expressionObjects" : [ "physicalColumn:OKTAL.DWH.F_NABAVA.PARTNER_ID", "physicalColumn:OKTAL.DWH.V_D_UGOVORI_NAB.PARTNER_ID", "physicalColumn:OKTAL.DWH.F_NABAVA.DATE_ID", "physicalColumn:OKTAL.DWH.V_D_UGOVORI_NAB.DATUM_OD_ID", "physicalColumn:OKTAL.DWH.V_D_UGOVORI_NAB.DATUM_DO_ID" ]
+      },
+      "joinType" : "LEFT_OUTER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DATUM",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.DATE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DOSTAVNO_MJESTO",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.DOSTAVNO_MJESTO_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DOSTAVNO_MJESTO.DOSTAVNO_MJESTO_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_JEDINICE_MJERE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.JEDINICE_MJERE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.JEDINICE_MJERE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_MJ_TROSKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.MJ_TROSKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_MJ_TROSKA.MJ_TROSKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_SKLADISTE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.SKLADISTE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_SKLADISTE.SKLADISTE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_TVRTKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.TVRTKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_TVRTKA.TVRTKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_VALUTA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.VALUTA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_VALUTA.VALUTA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_VRSTA_DOK",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.VRSTA_DOKUMENTA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_VRSTA_DOK.VRSTA_DOKUMENTA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_CJENIK_PROD",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_CJENIK_PROD.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_DOBAVLJAC",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.PARTNER_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_DOBAVLJAC.PARTNER_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_REFQ",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_REFQ.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_VRSTA_ARTIKLA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_NABAVA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_VRSTA_ARTIKLA.ARTIKL_ID"
+      } ]
+    } ]
+  }
+}

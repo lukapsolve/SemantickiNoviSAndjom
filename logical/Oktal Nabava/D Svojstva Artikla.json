@@ -1,0 +1,1068 @@
+{
+  "logicalTable" : {
+    "name" : "D Svojstva Artikla",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "Svojstva Artikla Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.SVOJSTVA_ARTIKLA_ID" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Sifra Artikl",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.SIFRA_ARTIKL" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Naziv Artikl",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.NAZIV_ARTIKL" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.MALOPRODAJNI_RABAT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Sifproiz",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.SIFPROIZ" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ind Val",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.IND_VAL" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Int Klas",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.INT_KLAS" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Visina",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.VISINA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Sirina",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.SIRINA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Duljina",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DULJINA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tezina",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.TEZINA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cartarst",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.CARTARST" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ind Analize",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.IND_ANALIZE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Tezina Netto",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.TEZINA_NETTO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Kom Naziv",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.KOM_NAZIV" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Povratna Naknada",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.POVRATNA_NAKNADA" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Aktivacije",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DATUM_AKTIVACIJE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DATUM_PRVE_AKTIVACIJE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Id Source",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ID_SOURCE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ad1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.AD1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ad2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.AD2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Bc1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.BC1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Bc2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.BC2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Box1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.BOX1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Box2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.BOX2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cilin1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.CILIN1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cilin2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.CILIN2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cm21",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.CM21" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Cm22",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.CM22" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Diop1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DIOP1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Diop2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DIOP2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Doc1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DOC1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Doc2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DOC2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dp1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DP1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Dp2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.DP2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Gr1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.GR1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Gr2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.GR2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Hm1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.HM1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Hm2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.HM2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc S1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC_S1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc S2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC_S2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc T1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC_T1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Jjvc T2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.JJVC_T2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Koef1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.KOEF1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Koef2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.KOEF2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Kom1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.KOM1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Kom2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.KOM2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Logisticka Grupa1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.LOGISTICKA_GRUPA1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Logisticka Grupa2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.LOGISTICKA_GRUPA2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ml1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ML1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Ml2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ML2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Os1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.OS1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Os2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.OS2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Promjer1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.PROMJER1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Promjer2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.PROMJER2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Reg1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.REG1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Reg2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.REG2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Rj1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.RJ1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Rj2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.RJ2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Temp Sklad1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.TEMP_SKLAD1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Temp Sklad2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.TEMP_SKLAD2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Uzorak1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.UZORAK1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Uzorak2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.UZORAK2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Volumen1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.VOLUMEN1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Volumen2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.VOLUMEN2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Web Shop1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.WEB_SHOP1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Web Shop2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.WEB_SHOP2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Zp1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ZP1" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Zp2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ZP2" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Valid From",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.VALID_FROM" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Valid To",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.VALID_TO" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Is Current",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.IS_CURRENT" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Artikl Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "D_SVOJSTVA_ARTIKLA",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ARTIKL_ID" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "D_SVOJSTVA_ARTIKLA",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL.DWH.D_SVOJSTVA_ARTIKLA" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "Artikl Id" ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Komercijalist",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.VLASNIK"
+    }, {
+      "name" : "Sifra Komercijjaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.SIFRA KOMERCIJALIST"
+    }, {
+      "name" : "Naziv Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.NAZIV KOMERCIJALIST"
+    }, {
+      "name" : "Indikator Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.INDVAL"
+    }, {
+      "name" : "Logname",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.LOGNAME"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.REGIJA"
+    }, {
+      "name" : "Sifra-Naziv Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.Sifra-Naziv Komercijaliste"
+    }, {
+      "name" : "Komercijalista Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D KOMERCIJALIST.Aktivan"
+    } ]
+  }
+}

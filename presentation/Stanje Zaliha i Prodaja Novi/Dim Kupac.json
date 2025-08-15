@@ -1,0 +1,105 @@
+{
+  "presentationTable" : {
+    "name" : "Dim Kupac",
+    "presentationColumns" : [ {
+      "name" : "Partner Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Partner Id"
+    }, {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Vlasnik"
+    }, {
+      "name" : "Ind Dobavljac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ind Dobavljac"
+    }, {
+      "name" : "Ind Kupac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ind Kupac"
+    }, {
+      "name" : "Sifra Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Sifra Partner"
+    }, {
+      "name" : "Naziv Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Naziv Partner"
+    }, {
+      "name" : "Puni Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Puni Naziv"
+    }, {
+      "name" : "Oib",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Oib"
+    }, {
+      "name" : "Vat Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Vat Id"
+    }, {
+      "name" : "Vat Id 3z",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Vat Id 3z"
+    }, {
+      "name" : "Email",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Email"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Drzava"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ind Val"
+    }, {
+      "name" : "Prez Ime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Prez Ime"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Mjesto"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ulica"
+    }, {
+      "name" : "Pobl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Pobl"
+    }, {
+      "name" : "Phone",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Phone"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Fax"
+    }, {
+      "name" : "Vrst Pp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Vrst Pp"
+    }, {
+      "name" : "Naz Vrst Vrsta Pp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Naz Vrst Vrsta Pp"
+    }, {
+      "name" : "Ind Val Pp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ind Val Pp"
+    }, {
+      "name" : "Ptt Broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ptt Broj"
+    }, {
+      "name" : "Naz Mj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Naz Mj"
+    }, {
+      "name" : "Grupacija1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupacija1"
+    }, {
+      "name" : "Valid From",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Valid From"
+    }, {
+      "name" : "Valid To",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Valid To"
+    }, {
+      "name" : "Is Current",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Is Current"
+    }, {
+      "name" : "Ind Povezano Drustvo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Ind Povezano Drustvo"
+    }, {
+      "name" : "Sifra Naziv Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Sifra Naziv Partner"
+    }, {
+      "name" : "Last Update Date",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Last Update Date"
+    }, {
+      "name" : "Grupa Vrste Pp",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Grupa Vrste Pp"
+    }, {
+      "name" : "Trziste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Kupac.Trziste"
+    } ]
+  }
+}

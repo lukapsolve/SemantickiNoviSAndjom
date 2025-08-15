@@ -1,0 +1,60 @@
+{
+  "presentationTable" : {
+    "name" : "Vrsta Artikla",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.VLASNIK"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.SIFRA ARTIKLA"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NAZIV ARTIKLA"
+    }, {
+      "name" : "Sifra Klasifikacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.SIFRA KLASIFIKACIJA"
+    }, {
+      "name" : "Naziv Klasifikacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NAZIV KLASIFIKACIJA"
+    }, {
+      "name" : "Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.OZNAKA"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NAZIV"
+    }, {
+      "name" : "Nadr Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NADR OZNAKA"
+    }, {
+      "name" : "Nadr Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NADR NAZIV"
+    }, {
+      "name" : "Sifra Dobavljac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.SIFRA DOBAVLJAC"
+    }, {
+      "name" : "Naziv Dobavljac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NAZIV DOBAVLJAC"
+    }, {
+      "name" : "Artikl Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.ARTIKL AKTIVAN"
+    }, {
+      "name" : "Artikl Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.ARTIKL DATUM OD"
+    }, {
+      "name" : "Artikl Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.ARTIKL DATUM DO"
+    }, {
+      "name" : "Klasifikacija Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM OD"
+    }, {
+      "name" : "Klasifikacija Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM DO"
+    }, {
+      "name" : "Oznaka I Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.Oznaka Naziv"
+    }, {
+      "name" : "Naziv Nabavna Organizacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D VRSTA ARTIKLA.NAZIV NABAVNA ORGANIZACIJA"
+    } ]
+  }
+}

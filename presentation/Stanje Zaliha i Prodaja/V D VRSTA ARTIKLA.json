@@ -1,0 +1,72 @@
+{
+  "presentationTable" : {
+    "name" : "V D VRSTA ARTIKLA",
+    "presentationColumns" : [ {
+      "name" : "KLASA DOBAVLJAC ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.KLASA DOBAVLJAC ID"
+    }, {
+      "name" : "VLASNIK",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.VLASNIK"
+    }, {
+      "name" : "SIFRA ARTIKLA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.SIFRA ARTIKLA"
+    }, {
+      "name" : "NAZIV ARTIKLA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NAZIV ARTIKLA"
+    }, {
+      "name" : "ID SOURCE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.ID SOURCE"
+    }, {
+      "name" : "SIFRA KLASIFIKACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.SIFRA KLASIFIKACIJA"
+    }, {
+      "name" : "NAZIV KLASIFIKACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NAZIV KLASIFIKACIJA"
+    }, {
+      "name" : "OZNAKA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.OZNAKA"
+    }, {
+      "name" : "NAZIV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NAZIV"
+    }, {
+      "name" : "NADR KLA ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NADR KLA ID"
+    }, {
+      "name" : "NADR OZNAKA",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NADR OZNAKA"
+    }, {
+      "name" : "NADR NAZIV",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NADR NAZIV"
+    }, {
+      "name" : "SIFRA DOBAVLJAC",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.SIFRA DOBAVLJAC"
+    }, {
+      "name" : "NAZIV DOBAVLJAC",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NAZIV DOBAVLJAC"
+    }, {
+      "name" : "DOBAVLJAC AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.DOBAVLJAC AKTIVAN"
+    }, {
+      "name" : "ARTIKL AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.ARTIKL AKTIVAN"
+    }, {
+      "name" : "KLASIFIKACIJA AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.KLASIFIKACIJA AKTIVAN"
+    }, {
+      "name" : "ARTIKL DATUM OD",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.ARTIKL DATUM OD"
+    }, {
+      "name" : "ARTIKL DATUM DO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.ARTIKL DATUM DO"
+    }, {
+      "name" : "KLASIFIKACIJA DATUM OD",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM OD"
+    }, {
+      "name" : "KLASIFIKACIJA DATUM DO",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.KLASIFIKACIJA DATUM DO"
+    }, {
+      "name" : "Naziv Nabavne Organizacije",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA.NAZIV NABAVNA ORGANIZACIJA"
+    } ]
+  }
+}

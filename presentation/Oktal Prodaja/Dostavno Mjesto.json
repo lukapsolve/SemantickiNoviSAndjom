@@ -1,0 +1,57 @@
+{
+  "presentationTable" : {
+    "name" : "Dostavno Mjesto",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.VLASNIK"
+    }, {
+      "name" : "Sifra Dostavnog Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.SIFRADM"
+    }, {
+      "name" : "Naziv Dostavnog Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.NAZIVDM"
+    }, {
+      "name" : "Adresa Dostavnog Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.ADRESA"
+    }, {
+      "name" : "PTT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.PTT"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.ULICA"
+    }, {
+      "name" : "Telefon",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.FAX"
+    }, {
+      "name" : "Dostavno Mjesto Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.DMAKTIVAN"
+    }, {
+      "name" : "Sifra Skladista",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.SIFSKL"
+    }, {
+      "name" : "INDTS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.INDTS"
+    }, {
+      "name" : "Klasa KP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.KLASAKP"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.REGIJA"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.DRZAVA"
+    }, {
+      "name" : "Komercijalist",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.KOMERCIJALIST"
+    }, {
+      "name" : "Komercijalist Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DOSTAVNO MJESTO.KOMERCIJALISTAKTIVAN"
+    } ]
+  }
+}

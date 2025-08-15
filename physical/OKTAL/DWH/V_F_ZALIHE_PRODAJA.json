@@ -1,0 +1,167 @@
+{
+  "physicalTable" : {
+    "name" : "V_F_ZALIHE_PRODAJA",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "DATE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TVRTKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SKLADISTE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ROK",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "SERIJA",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "STVARNA_ZALIHA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "REZERVIRANO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NEUSKLADJENO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "BLOKIRANO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RASPOLOZIVO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ZADNJA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PROSJECNA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PRVI_ULAZ",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PRODATA_KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "CIJENA_VPC",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "FAKTURNA_VRIJEDNOST",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VELEPRODAJNA_VRIJEDNOST",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "REALIZACIJA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "MALOPRODAJNI_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "AKCIJSKI_RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RABAT",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "POREZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KLASA_DOBAVLJAC_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_ZALIHE_PRODAJA.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DATUM",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_ZALIHE_PRODAJA.DATE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_SKLADISTE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_ZALIHE_PRODAJA.SKLADISTE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_SKLADISTE.SKLADISTE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_TVRTKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_ZALIHE_PRODAJA.TVRTKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_TVRTKA.TVRTKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_VRSTA_ARTIKLA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_ZALIHE_PRODAJA.KLASA_DOBAVLJAC_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_VRSTA_ARTIKLA.KLASA_DOBAVLJAC_ID"
+      } ]
+    } ]
+  }
+}

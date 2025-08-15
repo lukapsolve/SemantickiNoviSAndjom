@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "Dim Date",
+    "sourceTable": "physicalTable:OKTAL_1.DWH.D_DATUM",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "DATE_ID"
+      ]
+    ]
+  }
+}

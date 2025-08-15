@@ -1,0 +1,129 @@
+{
+  "presentationTable" : {
+    "name" : "Dim Date",
+    "presentationColumns" : [ {
+      "name" : "Month Day Number",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Day Number"
+    }, {
+      "name" : "Year Day Number",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year Day Number"
+    }, {
+      "name" : "Month Work Day Number",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Work Day Number"
+    }, {
+      "name" : "Work Day Indicator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Work Day Indicator"
+    }, {
+      "name" : "Year Week Number",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year Week Number"
+    }, {
+      "name" : "Week Begin Date",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Begin Date"
+    }, {
+      "name" : "Week Begin Date Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Begin Date Id"
+    }, {
+      "name" : "Year Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year Id"
+    }, {
+      "name" : "Year Month Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year Month Id"
+    }, {
+      "name" : "Fiscal Year Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Fiscal Year Id"
+    }, {
+      "name" : "Month Last Day Indicator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Last Day Indicator"
+    }, {
+      "name" : "Month Last Working Day Indicator",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Last Working Day Indicator"
+    }, {
+      "name" : "Week Day Name",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Day Name"
+    }, {
+      "name" : "Week Day Abbreviation",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Day Abbreviation"
+    }, {
+      "name" : "Week Day Name English",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Day Name English"
+    }, {
+      "name" : "Week Day Abbreviation English",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Day Abbreviation English"
+    }, {
+      "name" : "Week Day Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Week Day Id"
+    }, {
+      "name" : "Month Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Id"
+    }, {
+      "name" : "Month Name",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Name"
+    }, {
+      "name" : "Month Abbreviation",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Abbreviation"
+    }, {
+      "name" : "Month Name English",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Name English"
+    }, {
+      "name" : "Month Abbreviation English",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month Abbreviation English"
+    }, {
+      "name" : "Fiscal Month Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Fiscal Month Id"
+    }, {
+      "name" : "Quarter Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Quarter Id"
+    }, {
+      "name" : "Quarter Name",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Quarter Name"
+    }, {
+      "name" : "Quarter Abbreviation",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Quarter Abbreviation"
+    }, {
+      "name" : "Fiscal Quarter Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Fiscal Quarter Id"
+    }, {
+      "name" : "Date Created",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Date Created"
+    }, {
+      "name" : "Date Modified",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Date Modified"
+    }, {
+      "name" : "Etl Cycle Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Etl Cycle Id"
+    }, {
+      "name" : "Note",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Note"
+    }, {
+      "name" : "Date Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Date Id"
+    }, {
+      "name" : "Year Work Day Number",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year Work Day Number"
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:Oktal Stanje Zaliha i Prodaja Novi.Dim Date",
+      "levels" : [ {
+        "name" : "Total Time",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Total Time"
+      }, {
+        "name" : "Year",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Year",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Date.Year Id"
+      }, {
+        "name" : "Month",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Month",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Date.Month Id"
+      }, {
+        "name" : "Quarter",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Quarter",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Date.Quarter Id"
+      }, {
+        "name" : "Day Detail",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Stanje Zaliha i Prodaja Novi.Dim Date.Day Detail",
+        "displayColumn" : "presentationColumn:Stanje Zaliha i Prodaja Novi.Dim Date.Date Id"
+      } ]
+    } ]
+  }
+}

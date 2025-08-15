@@ -1,0 +1,231 @@
+{
+  "presentationTable" : {
+    "name" : "D Svojstva Artikla",
+    "presentationColumns" : [ {
+      "name" : "Svojstva Artikla Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Svojstva Artikla Id"
+    }, {
+      "name" : "Sifra Artikl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Sifra Artikl"
+    }, {
+      "name" : "Naziv Artikl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Naziv Artikl"
+    }, {
+      "name" : "Maloprodajni Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Maloprodajni Rabat"
+    }, {
+      "name" : "Sifproiz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Sifproiz"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ind Val"
+    }, {
+      "name" : "Int Klas",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Int Klas"
+    }, {
+      "name" : "Visina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Visina"
+    }, {
+      "name" : "Sirina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Sirina"
+    }, {
+      "name" : "Duljina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Duljina"
+    }, {
+      "name" : "Tezina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Tezina"
+    }, {
+      "name" : "Cartarst",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Cartarst"
+    }, {
+      "name" : "Ind Analize",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ind Analize"
+    }, {
+      "name" : "Tezina Netto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Tezina Netto"
+    }, {
+      "name" : "Kom Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Kom Naziv"
+    }, {
+      "name" : "Povratna Naknada",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Povratna Naknada"
+    }, {
+      "name" : "Datum Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Datum Aktivacije"
+    }, {
+      "name" : "Datum Prve Aktivacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Datum Prve Aktivacije"
+    }, {
+      "name" : "Id Source",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Id Source"
+    }, {
+      "name" : "Ad1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ad1"
+    }, {
+      "name" : "Ad2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ad2"
+    }, {
+      "name" : "Bc1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Bc1"
+    }, {
+      "name" : "Bc2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Bc2"
+    }, {
+      "name" : "Box1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Box1"
+    }, {
+      "name" : "Box2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Box2"
+    }, {
+      "name" : "Cilin1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Cilin1"
+    }, {
+      "name" : "Cilin2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Cilin2"
+    }, {
+      "name" : "Cm21",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Cm21"
+    }, {
+      "name" : "Cm22",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Cm22"
+    }, {
+      "name" : "Diop1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Diop1"
+    }, {
+      "name" : "Diop2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Diop2"
+    }, {
+      "name" : "Doc1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Doc1"
+    }, {
+      "name" : "Doc2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Doc2"
+    }, {
+      "name" : "Dp1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Dp1"
+    }, {
+      "name" : "Dp2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Dp2"
+    }, {
+      "name" : "Gr1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Gr1"
+    }, {
+      "name" : "Gr2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Gr2"
+    }, {
+      "name" : "Hm1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Hm1"
+    }, {
+      "name" : "Hm2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Hm2"
+    }, {
+      "name" : "Jjvc1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc1"
+    }, {
+      "name" : "Jjvc2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc2"
+    }, {
+      "name" : "Jjvc S1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc S1"
+    }, {
+      "name" : "Jjvc S2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc S2"
+    }, {
+      "name" : "Jjvc T1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc T1"
+    }, {
+      "name" : "Jjvc T2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Jjvc T2"
+    }, {
+      "name" : "Koef1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Koef1"
+    }, {
+      "name" : "Koef2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Koef2"
+    }, {
+      "name" : "Kom1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Kom1"
+    }, {
+      "name" : "Kom2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Kom2"
+    }, {
+      "name" : "Logisticka Grupa1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Logisticka Grupa1"
+    }, {
+      "name" : "Logisticka Grupa2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Logisticka Grupa2"
+    }, {
+      "name" : "Ml1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ml1"
+    }, {
+      "name" : "Ml2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Ml2"
+    }, {
+      "name" : "Os1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Os1"
+    }, {
+      "name" : "Os2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Os2"
+    }, {
+      "name" : "Promjer1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Promjer1"
+    }, {
+      "name" : "Promjer2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Promjer2"
+    }, {
+      "name" : "Reg1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Reg1"
+    }, {
+      "name" : "Reg2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Reg2"
+    }, {
+      "name" : "Rj1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Rj1"
+    }, {
+      "name" : "Rj2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Rj2"
+    }, {
+      "name" : "Temp Sklad1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Temp Sklad1"
+    }, {
+      "name" : "Temp Sklad2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Temp Sklad2"
+    }, {
+      "name" : "Uzorak1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Uzorak1"
+    }, {
+      "name" : "Uzorak2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Uzorak2"
+    }, {
+      "name" : "Volumen1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Volumen1"
+    }, {
+      "name" : "Volumen2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Volumen2"
+    }, {
+      "name" : "Web Shop1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Web Shop1"
+    }, {
+      "name" : "Web Shop2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Web Shop2"
+    }, {
+      "name" : "Zp1",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Zp1"
+    }, {
+      "name" : "Zp2",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Zp2"
+    }, {
+      "name" : "Valid From",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Valid From"
+    }, {
+      "name" : "Valid To",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Valid To"
+    }, {
+      "name" : "Is Current",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Is Current"
+    }, {
+      "name" : "Artikl Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D Svojstva Artikla.Artikl Id"
+    } ]
+  }
+}

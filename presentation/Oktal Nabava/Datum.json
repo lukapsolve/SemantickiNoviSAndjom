@@ -1,0 +1,111 @@
+{
+  "presentationTable" : {
+    "name" : "Datum",
+    "presentationColumns" : [ {
+      "name" : "DatumR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.DATE"
+    }, {
+      "name" : "Redni Broj U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHDAYNUMBER"
+    }, {
+      "name" : "Redni Broj U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.YEARDAYNUMBER"
+    }, {
+      "name" : "Redni Broj Radnog Dana U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHWORKDAYNUMBER"
+    }, {
+      "name" : "Indikator Radnog Dana",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WORKDAYINDICATOR"
+    }, {
+      "name" : "Broj Tjedna U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.YEARWEEKNUMBER"
+    }, {
+      "name" : "Prvi Dan U Tjednu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKBEGINDATE"
+    }, {
+      "name" : "Prvi Dan U Tjednu ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKBEGINDATEID"
+    }, {
+      "name" : "Godina ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.YEARID"
+    }, {
+      "name" : "Godina Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.YEARMONTHID"
+    }, {
+      "name" : "Fiskalna Godina ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.FISCALYEARID"
+    }, {
+      "name" : "Indikator Posljednjeg Dana U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHLASTDAYINDICATOR"
+    }, {
+      "name" : "Indikator Posljednjeg Radnog Dana U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHLASTWORKINGDAYINDICATOR"
+    }, {
+      "name" : "Naziv Dana",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKDAYNAME"
+    }, {
+      "name" : "Naziv Dana Skraceno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKDAYABBREVIATION"
+    }, {
+      "name" : "Naziv Dana Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKDAYNAMEENGLISH"
+    }, {
+      "name" : "Naziv Dana Skraceno Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKDAYABBREVIATIONENGLISH"
+    }, {
+      "name" : "Dan U Tjednu ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.WEEKDAYID"
+    }, {
+      "name" : "Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHID"
+    }, {
+      "name" : "Naziv Mjeseca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHNAME"
+    }, {
+      "name" : "Naziv Mjeseca Skraceno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHABBREVIATION"
+    }, {
+      "name" : "Naziv Mjeseca Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHNAMEENGLISH"
+    }, {
+      "name" : "Naziv Mjeseca Skraceno Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.MONTHABBREVIATIONENGLISH"
+    }, {
+      "name" : "Fiskalni Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.FISCALMONTHID"
+    }, {
+      "name" : "Qvartal ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.QUARTERID"
+    }, {
+      "name" : "Naziv Kvartala",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.QUARTERNAME"
+    }, {
+      "name" : "Naziv Kvartala Skraceno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.QUARTERABBREVIATION"
+    }, {
+      "name" : "Fiskalni Kvartal ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.FISCALQUARTERID"
+    }, {
+      "name" : "DATECREATED",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.DATECREATED"
+    }, {
+      "name" : "DATEMODIFIED",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.DATEMODIFIED"
+    }, {
+      "name" : "ETLCYCLEID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.ETLCYCLEID"
+    }, {
+      "name" : "Note",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.NOTE"
+    }, {
+      "name" : "Date ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.DATEID"
+    }, {
+      "name" : "Broj Radnog Dana U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.YEARWORKDAYNUMBER"
+    }, {
+      "name" : "Datum",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_DATUM.DATE"
+    } ]
+  }
+}

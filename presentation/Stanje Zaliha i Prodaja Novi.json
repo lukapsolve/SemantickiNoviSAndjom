@@ -1,0 +1,17 @@
+{
+  "subjectArea" : {
+    "name" : "Stanje Zaliha i Prodaja Novi",
+    "sourceBusinessModel" : "businessModel:Oktal Stanje Zaliha i Prodaja Novi",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja Novi.Fact Prodaja"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja Novi.Dim Date"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja Novi.Dim Artikl"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja Novi.Dim Kupac"
+    } ]
+  }
+}

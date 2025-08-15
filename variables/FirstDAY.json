@@ -1,0 +1,21 @@
+{
+  "initBlock" : {
+    "name" : "FirstDAY",
+    "type" : "GLOBAL",
+    "connectionPool" : "connectionPool:OKTAL_1.New Connection Pool_1",
+    "selectStatements" : [ {
+      "databaseType" : "DEFAULT",
+      "query" : "SELECT TO_CHAR(TRUNC(SYSDATE, 'YYYY'), 'DD.MM.YYYY') AS prvi_dan_godine\nFROM dual;"
+    } ],
+    "variables" : [ {
+      "name" : "FirstDAY",
+      "description" : "Prvi dan u godini"
+    } ],
+    "runSchedule" : {
+      "interval" : 1,
+      "intervalUnit" : "DAYS",
+      "startingOn" : "2025-08-13 10:13:59"
+    },
+    "disable" : false
+  }
+}

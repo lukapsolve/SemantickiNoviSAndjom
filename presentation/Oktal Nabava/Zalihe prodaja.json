@@ -1,0 +1,75 @@
+{
+  "presentationTable" : {
+    "name" : "Zalihe prodaja",
+    "presentationColumns" : [ {
+      "name" : "DATE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.DATE ID"
+    }, {
+      "name" : "TVRTKA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.TVRTKA ID"
+    }, {
+      "name" : "ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.ARTIKL ID"
+    }, {
+      "name" : "SKLADISTE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.SKLADISTE ID"
+    }, {
+      "name" : "ROK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.ROK"
+    }, {
+      "name" : "SERIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.SERIJA"
+    }, {
+      "name" : "STVARNA ZALIHA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.STVARNA ZALIHA"
+    }, {
+      "name" : "REZERVIRANO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.REZERVIRANO"
+    }, {
+      "name" : "NEUSKLADJENO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.NEUSKLADJENO"
+    }, {
+      "name" : "BLOKIRANO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.BLOKIRANO"
+    }, {
+      "name" : "RASPOLOZIVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.RASPOLOZIVO"
+    }, {
+      "name" : "ZADNJA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.ZADNJA CIJENA"
+    }, {
+      "name" : "PROSJECNA CIJENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.PROSJECNA CIJENA"
+    }, {
+      "name" : "PRVI ULAZ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.PRVI ULAZ"
+    }, {
+      "name" : "PRODATA KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.PRODATA KOLICINA"
+    }, {
+      "name" : "CIJENA VPC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.CIJENA VPC"
+    }, {
+      "name" : "FAKTURNA VRIJEDNOST",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.FAKTURNA VRIJEDNOST"
+    }, {
+      "name" : "VELEPRODAJNA VRIJEDNOST",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.VELEPRODAJNA VRIJEDNOST"
+    }, {
+      "name" : "REALIZACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.REALIZACIJA"
+    }, {
+      "name" : "MALOPRODAJNI RABAT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.MALOPRODAJNI RABAT"
+    }, {
+      "name" : "AKCIJSKI RABAT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.AKCIJSKI RABAT"
+    }, {
+      "name" : "RABAT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.RABAT"
+    }, {
+      "name" : "POREZ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F ZALIHE PRODAJA.POREZ"
+    } ]
+  }
+}

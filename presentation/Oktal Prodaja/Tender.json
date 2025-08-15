@@ -1,0 +1,102 @@
+{
+  "presentationTable" : {
+    "name" : "Tender",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.VLASNIK"
+    }, {
+      "name" : "Tender",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.TENDER"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.NAZIV"
+    }, {
+      "name" : "Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.PARTNER"
+    }, {
+      "name" : "Dostavno Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.DOSTAVNO_MJESTO"
+    }, {
+      "name" : "Broj Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.BROJ_DOK"
+    }, {
+      "name" : "Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.DATUM_OD"
+    }, {
+      "name" : "Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.DATUM_DO"
+    }, {
+      "name" : "Rok Placanja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.ROK_PLACANJA"
+    }, {
+      "name" : "Datum Zatvaranja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.DATUM_ZAT"
+    }, {
+      "name" : "Odgovara",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.ODGOVARA"
+    }, {
+      "name" : "Ovjerio",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.OVJERIO"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.NAPOMENA"
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.STATUS"
+    }, {
+      "name" : "Spec Tender",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.SPEC_TENDER"
+    }, {
+      "name" : "Opis",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.OPIS"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.KOLICINA"
+    }, {
+      "name" : "Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.CIJENA"
+    }, {
+      "name" : "Datum Zabrane",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.DATUM_ZABRANE"
+    }, {
+      "name" : "Napomena Stavka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.NAPOMENA_STAVKA"
+    }, {
+      "name" : "Ind Akt",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.IND_AKT"
+    }, {
+      "name" : "Rabat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.RABAT"
+    }, {
+      "name" : "Zab Prod Ind",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.ZAB_PROD_IND"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.SIFRA_ARTIKLA"
+    }, {
+      "name" : "Koeficijent",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.KOEFICIJENT"
+    }, {
+      "name" : "Prioritet",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.PRIORITET"
+    }, {
+      "name" : "Nab Cijena Kalk",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.NAB_CIJENA_KALK"
+    }, {
+      "name" : "Nab Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.NAB_CIJENA"
+    }, {
+      "name" : "VPR Marza",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.VPR_MARZA"
+    }, {
+      "name" : "VPR Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.VPR_CIJENA"
+    }, {
+      "name" : "Zaliha",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.ZALIHA"
+    }, {
+      "name" : "Ind Del",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_TENDER.IND_DEL"
+    } ]
+  }
+}

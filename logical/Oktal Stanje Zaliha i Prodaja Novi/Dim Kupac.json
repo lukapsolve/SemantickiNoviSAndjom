@@ -1,0 +1,1011 @@
+{
+  "logicalTable" : {
+    "name" : "Dim Kupac",
+    "type" : "DIMENSION",
+    "primaryKey" : [ "Partner Id" ],
+    "logicalColumns" : [ {
+      "name" : "Partner Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.PARTNER_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Vlasnik",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VLASNIK" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ind Dobavljac",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_DOBAVLJAC" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ind Kupac",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_KUPAC" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Sifra Partner",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.SIFRA_PARTNER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Naziv Partner",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.NAZIV_PARTNER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Puni Naziv",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.PUNI_NAZIV" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Oib",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.OIB" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Vat Id",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VAT_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Vat Id 3z",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VAT_ID_3Z" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Email",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EMAIL" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Drzava",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.DRZAVA" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ind Val",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_VAL" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Prez Ime",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.PREZ_IME" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mjesto",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MJESTO" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ulica",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.ULICA" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Pobl",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.POBL" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Phone",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.PHONE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Fax",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.FAX" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Vrst Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VRST_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Naz Vrst Vrsta Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.NAZ_VRST_VRSTA_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ind Val Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_VAL_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ptt Broj",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.PTT_BROJ" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Naz Mj",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.NAZ_MJ" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Grupacija1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.GRUPACIJA1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija Kupca"
+    }, {
+      "name" : "Grupacija2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.GRUPACIJA2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Grupacija3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.GRUPACIJA3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Otc Akcije1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.OTC_AKCIJE1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Otc Akcije2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.OTC_AKCIJE2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Otc Akcije3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.OTC_AKCIJE3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailnab1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILNAB1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailnab2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILNAB2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailnab3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILNAB3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailmar1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILMAR1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailmar2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILMAR2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailmar3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILMAR3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailrav1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILRAV1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailrav2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILRAV2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mailrav3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAILRAV3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Posrednik1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_POSREDNIK1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Posrednik2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_POSREDNIK2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Posrednik3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_POSREDNIK3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Fmt Narudzbe1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_FMT_NARUDZBE1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Fmt Narudzbe2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_FMT_NARUDZBE2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Edi Fmt Narudzbe3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.EDI_FMT_NARUDZBE3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "B2b Portal1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.B2B_PORTAL1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "B2b Portal2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.B2B_PORTAL2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "B2b Portal3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.B2B_PORTAL3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mail Odobrenja1",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAIL_ODOBRENJA1" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mail Odobrenja2",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAIL_ODOBRENJA2" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Mail Odobrenja3",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.MAIL_ODOBRENJA3" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Valid From",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VALID_FROM" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Valid To",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VALID_TO" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Is Current",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IS_CURRENT" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Ind Povezano Drustvo",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_POVEZANO_DRUSTVO" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Sifra Naziv Partner",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.SIFRA_NAZIV_PARTNER" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Vrsta Pp Id",
+      "dataType" : "NUMERIC",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "Dim Kupac",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.VRSTA_PP_ID" ]
+          }
+        }, {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.VRSTA_PP_ID" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Vrsta Kupca"
+    }, {
+      "name" : "Sifra Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.SIFRA_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Naziv Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.NAZIV_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Last Update Date",
+      "dataType" : "DATETIME",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.LAST_UPDATE_DATE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Grupa Vrste Pp",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.GRUPA_VRSTE_PP" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija po Kupcu"
+    }, {
+      "name" : "Trziste",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "REFQ_VRSTA_PP",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.TRZISTE" ]
+          }
+        } ]
+      },
+      "logicalLevel" : "Grupacija Kupca Domaci/Ino"
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "Dim Kupac",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL_1.DWH.Dim Kupac" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "dataFilter" : {
+        "expressionTemplate" : "%1 = '1'",
+        "expressionObjects" : [ "physicalColumn:OKTAL_1.DWH.Dim Kupac.IND_KUPAC" ]
+      },
+      "distinctValues" : false
+    }, {
+      "name" : "REFQ_VRSTA_PP",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:OKTAL_1.DWH.REFQ_VRSTA_PP" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "hierarchyType" : "LEVEL_BASED",
+    "levelBasedHierarchy" : {
+      "defaultRootLevel" : "Total",
+      "ragged" : false,
+      "skipped" : false,
+      "logicalLevels" : [ {
+        "name" : "Total",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : true,
+        "disableAggregateToHigherLevel" : false
+      }, {
+        "name" : "Grupacija Kupca Domaci/Ino",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "Trziste" ],
+        "displayKey" : "Trziste"
+      }, {
+        "name" : "Grupacija Kupca",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "Grupacija1" ],
+        "displayKey" : "Grupacija1"
+      }, {
+        "name" : "Vrsta Kupca",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "Vrsta Pp Id" ],
+        "displayKey" : "Vrsta Pp Id"
+      }, {
+        "name" : "Grupacija po Kupcu",
+        "numberOfElements" : 1,
+        "grandTotalLevel" : false,
+        "disableAggregateToHigherLevel" : false,
+        "primaryKey" : [ "Partner Id" ],
+        "displayKey" : "Partner Id"
+      } ],
+      "logicalHierarchies" : [ {
+        "name" : "H1",
+        "levels" : [ "Total", "Grupacija Kupca Domaci/Ino", "Grupacija Kupca", "Vrsta Kupca", "Grupacija po Kupcu" ]
+      } ]
+    }
+  }
+}

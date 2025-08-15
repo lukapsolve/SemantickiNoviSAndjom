@@ -1,0 +1,18 @@
+{
+  "presentationTable" : {
+    "name" : "Prodaja Grupacije",
+    "presentationColumns" : [ {
+      "name" : "GRUPACIJA KUPCA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA GRUPACIJE.GRUPACIJA KUPCA"
+    }, {
+      "name" : "KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA GRUPACIJE.KOLICINA"
+    }, {
+      "name" : "REALIZACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA GRUPACIJE.REALIZACIJA"
+    }, {
+      "name" : "ROBNI REPORT FLAG",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA GRUPACIJE.ROBNI REPORT FLAG"
+    } ]
+  }
+}

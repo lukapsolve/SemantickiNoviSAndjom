@@ -1,0 +1,42 @@
+{
+  "presentationTable" : {
+    "name" : "Stanje Zaliha Fact",
+    "presentationColumns" : [ {
+      "name" : "Serija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.SERIJA"
+    }, {
+      "name" : "Rok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.ROK"
+    }, {
+      "name" : "Stvarna Zaliha",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.STVARNA ZALIHA"
+    }, {
+      "name" : "Rezervirano",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.REZERVIRANO"
+    }, {
+      "name" : "Neuskladjeno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.NEUSKLADJENO"
+    }, {
+      "name" : "Blokirano",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.BLOKIRANO"
+    }, {
+      "name" : "RASPOLOZIVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.RASPOLOZIVO"
+    }, {
+      "name" : "Zadnja Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.ZADNJA CIJENA"
+    }, {
+      "name" : "Prosjecna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.PROSJECNA CIJENA"
+    }, {
+      "name" : "Prvi Ulaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.PRVI ULAZ"
+    }, {
+      "name" : "Datum ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.DATE_ID"
+    }, {
+      "name" : "STVARNA ZALIHA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.F STANJE ZALIHA.STVARNA ZALIHA"
+    } ]
+  }
+}

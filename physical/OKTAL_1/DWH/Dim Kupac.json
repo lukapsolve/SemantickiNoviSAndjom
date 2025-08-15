@@ -1,0 +1,23 @@
+{
+  "physicalTable": {
+    "name": "Dim Kupac",
+    "sourceTable": "physicalTable:OKTAL_1.DWH.D_PARTNER",
+    "caching": {
+      "enable": true
+    },
+    "joins": [      {
+        "rightTable": "physicalTable:OKTAL_1.DWH.REFQ_VRSTA_PP",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:OKTAL_1.DWH.Dim Kupac.VRSTA_PP_ID",
+            "rightColumn": "physicalColumn:OKTAL_1.DWH.REFQ_VRSTA_PP.VRSTA_PP_ID"
+          }
+        ]
+      }
+    ],
+    "additionalKeys": [
+      [
+        "PARTNER_ID"
+      ]
+    ]
+  }
+}

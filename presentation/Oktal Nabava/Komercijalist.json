@@ -1,0 +1,24 @@
+{
+  "presentationTable" : {
+    "name" : "Komercijalist",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.VLASNIK"
+    }, {
+      "name" : "Sifra Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.SIFKOM"
+    }, {
+      "name" : "Naziv Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.NAZKOM"
+    }, {
+      "name" : "Regija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.REGIJA"
+    }, {
+      "name" : "Sifra-Naziv Komercijaliste",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.Sifra-Naziv Komercijaliste"
+    }, {
+      "name" : "Komercijalista Aktivan",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_KOMERCIJALIST.Aktivan"
+    } ]
+  }
+}

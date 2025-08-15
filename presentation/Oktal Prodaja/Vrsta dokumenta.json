@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Vrsta dokumenta",
+    "presentationColumns" : [ {
+      "name" : "Vrsta Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.VRST_DOK"
+    }, {
+      "name" : "Naziv Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.NAZ_DOK"
+    }, {
+      "name" : "Simbol Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.SIMBOL"
+    }, {
+      "name" : "Insikator Skladista",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.IND_SKL"
+    }, {
+      "name" : "Indikator Knjizenja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.IND_KNJ"
+    }, {
+      "name" : "Indikator Prometa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.IND_PROMET"
+    }, {
+      "name" : "Indikator Vazenja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.IND_VAL"
+    }, {
+      "name" : "Logname",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_VRSTA_DOK.LOGNAME"
+    } ]
+  }
+}

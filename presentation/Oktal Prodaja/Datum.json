@@ -1,0 +1,135 @@
+{
+  "presentationTable" : {
+    "name" : "Datum",
+    "presentationColumns" : [ {
+      "name" : "Datum ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.ID DATE"
+    }, {
+      "name" : "Naziv Dana U Tjednu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKDAYNAME"
+    }, {
+      "name" : "Naziv Dana Skraceno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKDAYABBREVIATION"
+    }, {
+      "name" : "Naziv Dana Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKDAYNAMEENGLISH"
+    }, {
+      "name" : "Naziv Dana Skraceno Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKDAYABBREVIATIONENGLISH"
+    }, {
+      "name" : "Dan U Tjednu ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKDAYID"
+    }, {
+      "name" : "Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHID"
+    }, {
+      "name" : "Naziv Mjeseca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHNAME"
+    }, {
+      "name" : "Mjesec Skracenica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHABBREVIATION"
+    }, {
+      "name" : "Naziv Mjeseca Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHNAMEENGLISH"
+    }, {
+      "name" : "Mjesec Skracenica Engl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHABBREVIATIONENGLISH"
+    }, {
+      "name" : "Fiskalni Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.FISCALMONTHID"
+    }, {
+      "name" : "Kvartal ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.QUARTERID"
+    }, {
+      "name" : "Kvartal Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.QUARTERNAME"
+    }, {
+      "name" : "Kvartal Naziv Skracenica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.QUARTERABBREVIATION"
+    }, {
+      "name" : "Fiskalni Kvartal ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.FISCALQUARTERID"
+    }, {
+      "name" : "DATECREATED",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.DATECREATED"
+    }, {
+      "name" : "DATEMODIFIED",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.DATEMODIFIED"
+    }, {
+      "name" : "ETLCYCLEID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.ETLCYCLEID"
+    }, {
+      "name" : "DatumR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.DATE"
+    }, {
+      "name" : "Redni Broj U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHDAYNUMBER"
+    }, {
+      "name" : "Redni Broj U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.YEARDAYNUMBER"
+    }, {
+      "name" : "Redni Broj Radnog Dana U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHWORKDAYNUMBER"
+    }, {
+      "name" : "Indikator Radnog Dana",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WORKDAYINDICATOR"
+    }, {
+      "name" : "Broj Tjedna U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.YEARWEEKNUMBER"
+    }, {
+      "name" : "Prvi Dan U Tjednu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKBEGINDATE"
+    }, {
+      "name" : "Prvi Dan U Tjednu ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.WEEKBEGINDATEID"
+    }, {
+      "name" : "Godina ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.YEARID"
+    }, {
+      "name" : "Godina Mjesec ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.YEARMONTHID"
+    }, {
+      "name" : "Fiskalna Godina ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.FISCALYEARID"
+    }, {
+      "name" : "Indikator Posljednjeg Dana U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHLASTDAYINDICATOR"
+    }, {
+      "name" : "Indikator Posljednjeg Radnog Dana U Mjesecu",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.MONTHLASTWORKINGDAYINDICATOR"
+    }, {
+      "name" : "NOTE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.NOTE"
+    }, {
+      "name" : "Broj Radnog Dana U Godini",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.YEARWORKDAYNUMBER"
+    }, {
+      "name" : "Datum",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D DATUM.DATE"
+    } ],
+    "hierarchies" : [ {
+      "name" : "H1",
+      "sourceLogicalTable" : "logicalTable:Oktal Prodaja.D DATUM",
+      "levels" : [ {
+        "name" : "Total",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Prodaja.D DATUM.Total"
+      }, {
+        "name" : "Year",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Prodaja.D DATUM.Year",
+        "displayColumn" : "presentationColumn:Oktal Prodaja.Datum.Godina ID"
+      }, {
+        "name" : "Quarter",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Prodaja.D DATUM.Quarter",
+        "displayColumn" : "presentationColumn:Oktal Prodaja.Datum.Kvartal ID"
+      }, {
+        "name" : "Month",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Prodaja.D DATUM.Month",
+        "displayColumn" : "presentationColumn:Oktal Prodaja.Datum.Mjesec ID"
+      }, {
+        "name" : "Date",
+        "sourceLogicalLevel" : "logicalLevel:Oktal Prodaja.D DATUM.Date",
+        "displayColumn" : "presentationColumn:Oktal Prodaja.Datum.DatumR"
+      } ]
+    } ]
+  }
+}

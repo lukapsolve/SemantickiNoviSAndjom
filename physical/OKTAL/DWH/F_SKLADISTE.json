@@ -1,0 +1,222 @@
+{
+  "physicalTable" : {
+    "name" : "F_SKLADISTE",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "ID_SOURCE",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TVRTKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PARTNER_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DOSTAVNO_MJESTO_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "MJ_TROSKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RADNIK_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PODVRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SKLADISTE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RAZLOG_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICE_MJERE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "STATUS_DATUM",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ODREDISNO_SKLADISTE",
+      "dataType" : "VARCHAR",
+      "length" : 6,
+      "nullable" : true
+    }, {
+      "name" : "BRDOK_EXT",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "DOKUMENT_VEZE",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "DOKUMENT_INIC",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "SERIJA",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "ROK",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "NARUCENO_ULAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ZAHTJEV_ULAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOL_ULAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NARUCENO_IZLAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ZAHTJEV_IZLAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOL_IZLAZ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NABAVNA_CIJENA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "NABAVNA_VRIJEDNOST_ARTIKL",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DATUM",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.DATE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_JEDINICE_MJERE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.JEDINICE_MJERE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_JEDINICE_MJERE.JEDINICE_MJERE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_SKLADISTE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.SKLADISTE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_SKLADISTE.SKLADISTE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_SVOJSTVA_ARTIKLA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_SVOJSTVA_ARTIKLA.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_TVRTKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.TVRTKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_TVRTKA.TVRTKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_DETALJI_ARTIKLA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_DETALJI_ARTIKLA.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_DOBAVLJAC",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.PARTNER_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_DOBAVLJAC.PARTNER_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_KUPAC",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.TVRTKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_KUPAC.PARTNER_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_VRSTA_ARTIKLA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.F_SKLADISTE.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.V_D_VRSTA_ARTIKLA.ARTIKL_ID"
+      } ]
+    } ]
+  }
+}

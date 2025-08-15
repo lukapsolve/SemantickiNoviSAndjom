@@ -1,0 +1,51 @@
+{
+  "presentationTable" : {
+    "name" : "Cjenik Prodaja",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.VLASNIK"
+    }, {
+      "name" : "Sifra cjenika",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.SIF_CJ"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.NAZIV"
+    }, {
+      "name" : "Ind VM",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.IND_VM"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.IND_VAL"
+    }, {
+      "name" : "Ind Osn",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.IND_OSN"
+    }, {
+      "name" : "Ind Srv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.IND_SRV"
+    }, {
+      "name" : "Ind Vez",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.IND_VEZ"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.NAPOMENA"
+    }, {
+      "name" : "Likvidirano",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.LIKVIDIRAO"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.ŠIFRA_ARTIKLA"
+    }, {
+      "name" : "Veleprodajna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.CIJENA_VPC"
+    }, {
+      "name" : "Brdok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.BRDOK"
+    }, {
+      "name" : "Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.DATUM_OD"
+    }, {
+      "name" : "Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V_D_CJENIK_PROD.DATUM_DO"
+    } ]
+  }
+}

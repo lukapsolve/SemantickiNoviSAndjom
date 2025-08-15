@@ -1,0 +1,51 @@
+{
+  "subjectArea" : {
+    "name" : "Oktal Prodaja",
+    "sourceBusinessModel" : "businessModel:Oktal Prodaja",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Oktal Prodaja.Akcije"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Artikl"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Svojstva Artikla"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Vrsta artikla"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Datum"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Dostavno Mjesto"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Jedinice Mjere"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Tip dokumenta"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Vrsta dokumenta"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Podvrsta dokumenta"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Razlog dokumenta"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Komercijalist"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Kupac"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Ugovori Prodaja"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Mjesto Troska"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Radnik"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Skladiste"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Tender"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Tvrtka"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Prodaja Fakt"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Prodaja 2"
+    }, {
+      "name" : "presentationTable:Oktal Prodaja.Prodaja grupacije"
+    } ]
+  }
+}

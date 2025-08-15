@@ -1,0 +1,108 @@
+{
+  "presentationTable" : {
+    "name" : "D DATUM",
+    "presentationColumns" : [ {
+      "name" : "DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.DATE"
+    }, {
+      "name" : "MONTH DAY NUMBER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH DAY NUMBER"
+    }, {
+      "name" : "YEAR DAY NUMBER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.YEAR DAY NUMBER"
+    }, {
+      "name" : "MONTH WORK DAY NUMBER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH WORK DAY NUMBER"
+    }, {
+      "name" : "WORK DAY INDICATOR",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WORK DAY INDICATOR"
+    }, {
+      "name" : "YEAR WEEK NUMBER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.YEAR WEEK NUMBER"
+    }, {
+      "name" : "WEEK BEGIN DATE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK BEGIN DATE"
+    }, {
+      "name" : "WEEK BEGIN DATE ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK BEGIN DATE ID"
+    }, {
+      "name" : "YEAR ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.YEAR ID"
+    }, {
+      "name" : "YEAR MONTH ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.YEAR MONTH ID"
+    }, {
+      "name" : "FISCAL YEAR ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.FISCAL YEAR ID"
+    }, {
+      "name" : "MONTH LAST DAY INDICATOR",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH LAST DAY INDICATOR"
+    }, {
+      "name" : "MONTH LAST WORKING DAY INDICATOR",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH LAST WORKING DAY INDICATOR"
+    }, {
+      "name" : "WEEK DAY NAME",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK DAY NAME"
+    }, {
+      "name" : "WEEK DAY ABBREVIATION",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK DAY ABBREVIATION"
+    }, {
+      "name" : "WEEK DAY NAME ENGLISH",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK DAY NAME ENGLISH"
+    }, {
+      "name" : "WEEK DAY ABBREVIATION ENGLISH",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK DAY ABBREVIATION ENGLISH"
+    }, {
+      "name" : "WEEK DAY ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.WEEK DAY ID"
+    }, {
+      "name" : "MONTH ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH ID"
+    }, {
+      "name" : "MONTH NAME",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH NAME"
+    }, {
+      "name" : "MONTH ABBREVIATION",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH ABBREVIATION"
+    }, {
+      "name" : "MONTH NAME ENGLISH",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH NAME ENGLISH"
+    }, {
+      "name" : "MONTH ABBREVIATION ENGLISH",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.MONTH ABBREVIATION ENGLISH"
+    }, {
+      "name" : "FISCAL MONTH ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.FISCAL MONTH ID"
+    }, {
+      "name" : "QUARTER ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.QUARTER ID"
+    }, {
+      "name" : "QUARTER NAME",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.QUARTER NAME"
+    }, {
+      "name" : "QUARTER ABBREVIATION",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.QUARTER ABBREVIATION"
+    }, {
+      "name" : "FISCAL QUARTER ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.FISCAL QUARTER ID"
+    }, {
+      "name" : "DATE CREATED",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.DATE CREATED"
+    }, {
+      "name" : "DATE MODIFIED",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.DATE MODIFIED"
+    }, {
+      "name" : "ETL CYCLE ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.ETL CYCLE ID"
+    }, {
+      "name" : "NOTE",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.NOTE"
+    }, {
+      "name" : "DATE ID",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.DATE ID"
+    }, {
+      "name" : "YEAR WORK DAY NUMBER",
+      "sourceLogicalColumn" : "logicalColumn:Stanje Zaliha i Prodaja.D DATUM.YEAR WORK DAY NUMBER"
+    } ]
+  }
+}

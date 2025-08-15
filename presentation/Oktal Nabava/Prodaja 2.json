@@ -1,0 +1,162 @@
+{
+  "presentationTable" : {
+    "name" : "Prodaja 2",
+    "presentationColumns" : [ {
+      "name" : "TVRTKA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.TVRTKA ID"
+    }, {
+      "name" : "MJ TROSKA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.MJ TROSKA ID"
+    }, {
+      "name" : "VRSTA DOKUMENTA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.VRSTA DOKUMENTA ID"
+    }, {
+      "name" : "PODVRSTA DOKUMENTA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.PODVRSTA DOKUMENTA ID"
+    }, {
+      "name" : "RAZLOG DOKUMENTA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.RAZLOG DOKUMENTA ID"
+    }, {
+      "name" : "TIP DOKUMENTA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.TIP DOKUMENTA ID"
+    }, {
+      "name" : "PARTNER ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.PARTNER ID"
+    }, {
+      "name" : "DOSTAVNO MJESTO ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DOSTAVNO MJESTO ID"
+    }, {
+      "name" : "DATE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DATE ID"
+    }, {
+      "name" : "CASSA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.CASSA ID"
+    }, {
+      "name" : "AKCIJA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.AKCIJA ID"
+    }, {
+      "name" : "VALUTA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.VALUTA ID"
+    }, {
+      "name" : "RADNIK ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.RADNIK ID"
+    }, {
+      "name" : "KOMERCIJALIST ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.KOMERCIJALIST ID"
+    }, {
+      "name" : "ARTIKL ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.ARTIKL ID"
+    }, {
+      "name" : "TENDER ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.TENDER ID"
+    }, {
+      "name" : "JEDINICA MJERE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.JEDINICA MJERE"
+    }, {
+      "name" : "BR DOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.BR DOK"
+    }, {
+      "name" : "BRDOK EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.BRDOK EXT"
+    }, {
+      "name" : "DOK OTPREMNICA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DOK OTPREMNICA"
+    }, {
+      "name" : "DOK PRODAJE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DOK PRODAJE"
+    }, {
+      "name" : "BRDOK KUP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.BRDOK KUP"
+    }, {
+      "name" : "DATDOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DATDOK"
+    }, {
+      "name" : "OD DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.OD DVO"
+    }, {
+      "name" : "DO DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DO DVO"
+    }, {
+      "name" : "DAT LIKV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DAT LIKV"
+    }, {
+      "name" : "DOK STORNA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DOK STORNA"
+    }, {
+      "name" : "DOK STATUS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DOK STATUS"
+    }, {
+      "name" : "NAPOMENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.NAPOMENA"
+    }, {
+      "name" : "SIFRA CASSA VO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.SIFRA CASSA VO"
+    }, {
+      "name" : "TECAJ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.TECAJ"
+    }, {
+      "name" : "SERIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.SERIJA"
+    }, {
+      "name" : "ROK TRAJANJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.ROK TRAJANJA"
+    }, {
+      "name" : "KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.KOLICINA"
+    }, {
+      "name" : "ZB STOPA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.ZB STOPA"
+    }, {
+      "name" : "POVRATNA NAKNADA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.POVRATNA NAKNADA"
+    }, {
+      "name" : "CIJENA VPC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.CIJENA VPC"
+    }, {
+      "name" : "FV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.FV"
+    }, {
+      "name" : "VPV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.VPV"
+    }, {
+      "name" : "REALIZACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.REALIZACIJA"
+    }, {
+      "name" : "MPR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.MPR"
+    }, {
+      "name" : "AKR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.AKR"
+    }, {
+      "name" : "VPR",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.VPR"
+    }, {
+      "name" : "RABAT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.RABAT"
+    }, {
+      "name" : "POREZ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.POREZ"
+    }, {
+      "name" : "ROBNI REPORT FLAG",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.ROBNI REPORT FLAG"
+    }, {
+      "name" : "SKLADISTE ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.SKLADISTE ID"
+    }, {
+      "name" : "ISTORIJSKA KLASA DOBAVLJAC ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.ISTORIJSKA KLASA DOBAVLJAC ID"
+    }, {
+      "name" : "TRENUTNA KLASA DOBAVLJAC ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.TRENUTNA KLASA DOBAVLJAC ID"
+    }, {
+      "name" : "DATUM",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.DATUM"
+    }, {
+      "name" : "PRODAJNA VPC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.PRODAJNA VPC"
+    }, {
+      "name" : "VPC CJENIK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V F PRODAJA.VPC CJENIK"
+    } ]
+  }
+}

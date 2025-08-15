@@ -1,0 +1,9 @@
+{
+  "physicalTable": {
+    "name": "Dim Dobavljac",
+    "sourceTable": "physicalTable:OKTAL_1.DWH.D_PARTNER",
+    "caching": {
+      "enable": true
+    }
+  }
+}

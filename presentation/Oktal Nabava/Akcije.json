@@ -1,0 +1,78 @@
+{
+  "presentationTable" : {
+    "name" : "Akcije",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.VLASNIK"
+    }, {
+      "name" : "Sifra Akcije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SIFRA_AKCIJE"
+    }, {
+      "name" : "Naziv Akcije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.NAZIV_AKCIJE"
+    }, {
+      "name" : "Sifra Ita",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SIFRA_ITA"
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.STATUS"
+    }, {
+      "name" : "Pocetak",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.POCETAK"
+    }, {
+      "name" : "Kraj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.KRAJ"
+    }, {
+      "name" : "Svi Kupci",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SVI_KUPCI"
+    }, {
+      "name" : "Svi Artikli",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SVI_ARTIKLI"
+    }, {
+      "name" : "Dobavljac",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.DOBAVLJAC"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SIFRA_ARTIKLA"
+    }, {
+      "name" : "Vrstmat",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.VRSTMAT"
+    }, {
+      "name" : "Rabat Stopa",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.RABAT_STOPA"
+    }, {
+      "name" : "Opis",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.OPIS"
+    }, {
+      "name" : "Prioriteti",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.PRIORITET"
+    }, {
+      "name" : "Suma Stavaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.SUMA_STAVAKA"
+    }, {
+      "name" : "Tip Uvjeta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.TIP_UVJETA"
+    }, {
+      "name" : "Broj Pogodnosti",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.BROJ_POGODNOSTI"
+    }, {
+      "name" : "Ind Obaveznost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.IND_OBAVEZNOST"
+    }, {
+      "name" : "Kolicina",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.KOLICINA"
+    }, {
+      "name" : "Vrijednost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.VRIJEDNOST"
+    }, {
+      "name" : "Tip Pogodnosti",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.TIP_POGODNOSTI"
+    }, {
+      "name" : "Pogodnosti",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.POGODNOST"
+    }, {
+      "name" : "Pogodnosti Opis",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_AKCIJE.POGODNOST_OPIS"
+    } ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "presentationTable" : {
+    "name" : "Podvrsta dokumenta",
+    "presentationColumns" : [ {
+      "name" : "Vrsta Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.VRST_DOK"
+    }, {
+      "name" : "Naziv Dokumenta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.NAZ_DOK"
+    }, {
+      "name" : "Podvrsta Dokumenta Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.PVD_OZNAKA"
+    }, {
+      "name" : "Podvrsta Dokumenta Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.PVD_NAZIV"
+    }, {
+      "name" : "Indikator Vazenja",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_VAL"
+    }, {
+      "name" : "Podvrsta Dokumenta Dok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.PODVRSTA_DOK"
+    }, {
+      "name" : "Indikator Rucno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_RUCNO"
+    }, {
+      "name" : "Indikator Vlastita",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_VLASTITA"
+    }, {
+      "name" : "Indikator Knjizenja Zaliha",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_KNJ_ZAL"
+    }, {
+      "name" : "Indikator Knjizenja Prihoda",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_KNJ_PRI"
+    }, {
+      "name" : "Indikator Knjizenja Troskova",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.D_PODVRSTA_DOK.IND_KNJ_TRO"
+    } ]
+  }
+}

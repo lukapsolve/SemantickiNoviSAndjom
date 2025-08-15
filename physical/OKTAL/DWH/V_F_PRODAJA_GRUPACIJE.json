@@ -1,0 +1,307 @@
+{
+  "physicalTable" : {
+    "name" : "V_F_PRODAJA_GRUPACIJE",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "TVRTKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "MJ_TROSKA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "PODVRSTA_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RAZLOG_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TIP_DOKUMENTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "GRUPACIJA_KUPCA",
+      "dataType" : "VARCHAR",
+      "length" : 2000,
+      "nullable" : true
+    }, {
+      "name" : "DOSTAVNO_MJESTO_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "CASSA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "AKCIJA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "VALUTA_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "RADNIK_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "KOMERCIJALIST_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ARTIKL_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TENDER_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "JEDINICA_MJERE",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "BR_DOK",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "BRDOK_EXT",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "DOK_OTPREMNICA",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "DOK_PRODAJE",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "BRDOK_KUP",
+      "dataType" : "VARCHAR",
+      "length" : 60,
+      "nullable" : true
+    }, {
+      "name" : "DATDOK",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "OD_DVO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DO_DVO",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DAT_LIKV",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DOK_STORNA",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "DOK_STATUS",
+      "dataType" : "VARCHAR",
+      "length" : 1,
+      "nullable" : true
+    }, {
+      "name" : "NAPOMENA",
+      "dataType" : "VARCHAR",
+      "length" : 4000,
+      "nullable" : true
+    }, {
+      "name" : "SIFRA_CASSA_VO",
+      "dataType" : "VARCHAR",
+      "length" : 1,
+      "nullable" : true
+    }, {
+      "name" : "TECAJ",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SERIJA",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "ROK_TRAJANJA",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "KOLICINA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "REALIZACIJA",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ISTORIJSKA_KLASA_DOBAVLJAC_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "TRENUTNA_KLASA_DOBAVLJAC_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "DATUM",
+      "dataType" : "DATETIME",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "ROBNI_REPORT_FLAG",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    }, {
+      "name" : "SKLADISTE_ID",
+      "dataType" : "NUMERIC",
+      "length" : 0,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DATUM",
+      "useJoinExpression" : true,
+      "joinExpression" : {
+        "expressionTemplate" : "%1 = %2",
+        "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.DATE_ID", "physicalColumn:OKTAL.DWH.D_DATUM.DATE_ID" ]
+      },
+      "joinType" : "INNER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.V_D_VRSTA_ARTIKLA",
+      "useJoinExpression" : true,
+      "joinExpression" : {
+        "expressionTemplate" : "%1 = %2",
+        "expressionObjects" : [ "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.TRENUTNA_KLASA_DOBAVLJAC_ID", "physicalColumn:OKTAL.DWH.V_D_VRSTA_ARTIKLA.KLASA_DOBAVLJAC_ID" ]
+      },
+      "joinType" : "LEFT_OUTER",
+      "cardinality" : "MANY_TO_ONE"
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_AKCIJE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.AKCIJA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_AKCIJE.AKCIJA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_ARTIKL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.ARTIKL_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_ARTIKL.ARTIKL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_DOSTAVNO_MJESTO",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.DOSTAVNO_MJESTO_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_DOSTAVNO_MJESTO.DOSTAVNO_MJESTO_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_KOMERCIJALIST",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.KOMERCIJALIST_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_KOMERCIJALIST.KOMERCIJALIST_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_MJ_TROSKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.MJ_TROSKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_MJ_TROSKA.MJ_TROSKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_RADNIK",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.RADNIK_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_RADNIK.RADNIK_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_RAZLOG_DOK",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.RAZLOG_DOKUMENTA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_RAZLOG_DOK.RAZLOG_DOKUMENTA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_SKLADISTE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.SKLADISTE_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_SKLADISTE.SKLADISTE_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_TENDER",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.TENDER_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_TENDER.TENDER_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_TVRTKA",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.TVRTKA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_TVRTKA.TVRTKA_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:OKTAL.DWH.D_VRSTA_DOK",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:OKTAL.DWH.V_F_PRODAJA_GRUPACIJE.VRSTA_DOKUMENTA_ID",
+        "rightColumn" : "physicalColumn:OKTAL.DWH.D_VRSTA_DOK.VRSTA_DOKUMENTA_ID"
+      } ]
+    } ]
+  }
+}

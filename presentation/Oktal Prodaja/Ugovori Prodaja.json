@@ -1,0 +1,75 @@
+{
+  "presentationTable" : {
+    "name" : "Ugovori Prodaja",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.VLASNIK"
+    }, {
+      "name" : "Sifra Kupca",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.SIFRA KUPCA"
+    }, {
+      "name" : "Brug Txt",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.BRUG TXT"
+    }, {
+      "name" : "Napomena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.NAPOMENA"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.IND VAL"
+    }, {
+      "name" : "Ind Osn",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.IND OSN"
+    }, {
+      "name" : "Source ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.ID SOURCE"
+    }, {
+      "name" : "CREATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.CREATED BY"
+    }, {
+      "name" : "CREATION DATE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.CREATION DATE"
+    }, {
+      "name" : "LAST UPDATED BY",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.LAST UPDATED BY"
+    }, {
+      "name" : "LAST UPDATE DATE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.LAST UPDATE DATE"
+    }, {
+      "name" : "Vrsta Anex",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.VRSTA ANEX"
+    }, {
+      "name" : "Branex Txt",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.BRANEX TXT"
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.STATUS"
+    }, {
+      "name" : "Branex",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.BRANEX"
+    }, {
+      "name" : "Vrsta KLZ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.VRSTA KLZ"
+    }, {
+      "name" : "Podvrsta KLZ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.PODVRSTA KLZ"
+    }, {
+      "name" : "Vrijednost",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.VRIJEDNOST"
+    }, {
+      "name" : "Datum Od",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.DATUM OD"
+    }, {
+      "name" : "Datum Do",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.DATUM DO"
+    }, {
+      "name" : "Datum Od ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.DATUM OD ID"
+    }, {
+      "name" : "Datum Do ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.DATUM DO ID"
+    }, {
+      "name" : "Partner ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D UGOVORI PROD.PARTNER ID"
+    } ]
+  }
+}

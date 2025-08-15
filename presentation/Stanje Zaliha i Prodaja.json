@@ -1,0 +1,23 @@
+{
+  "subjectArea" : {
+    "name" : "Stanje Zaliha i Prodaja",
+    "sourceBusinessModel" : "businessModel:Stanje Zaliha i Prodaja",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.Artikl"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.D DATUM"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.D TVRTKA"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.V D DETALJI ARTIKLA"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.F STANJE ZALIHA"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.V D VRSTA ARTIKLA"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.V F PROD 05"
+    }, {
+      "name" : "presentationTable:Stanje Zaliha i Prodaja.D SKLADISTE"
+    } ]
+  }
+}

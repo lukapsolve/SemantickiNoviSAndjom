@@ -1,0 +1,48 @@
+{
+  "presentationTable" : {
+    "name" : "Fact Stanje Zaliha",
+    "presentationColumns" : [ {
+      "name" : "Tvrtka Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Tvrtka Id"
+    }, {
+      "name" : "Skladiste Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Skladiste Id"
+    }, {
+      "name" : "Artikl Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Artikl Id"
+    }, {
+      "name" : "Serija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Serija"
+    }, {
+      "name" : "Rok",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Rok"
+    }, {
+      "name" : "Stvarna Zaliha",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Stvarna Zaliha"
+    }, {
+      "name" : "Rezervirano",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Rezervirano"
+    }, {
+      "name" : "Neuskladjeno",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Neuskladjeno"
+    }, {
+      "name" : "Blokirano",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Blokirano"
+    }, {
+      "name" : "Raspolozivo",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Raspolozivo"
+    }, {
+      "name" : "Date Id",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Date Id"
+    }, {
+      "name" : "Prvi Ulaz",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Prvi Ulaz"
+    }, {
+      "name" : "Zadnja Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Zadnja Cijena"
+    }, {
+      "name" : "Prosjecna Cijena",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Stanje Zaliha i Prodaja Novi.Fact Stanje Zaliha.Prosjecna Cijena"
+    } ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "presentationTable" : {
+    "name" : "Kupac",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.VLASNIK"
+    }, {
+      "name" : "Sifra Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.SIFRA PARTNER"
+    }, {
+      "name" : "Naziv Partner",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.NAZIV PARTNER"
+    }, {
+      "name" : "Puni Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.PUNI NAZIV"
+    }, {
+      "name" : "OIB",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.OIB"
+    }, {
+      "name" : "VAT ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.VAT ID"
+    }, {
+      "name" : "VAT ID 3Z",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.VAT ID 3Z"
+    }, {
+      "name" : "Email",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.EMAIL"
+    }, {
+      "name" : "Drzava",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.DRZAVA"
+    }, {
+      "name" : "Ind Val",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.IND VAL"
+    }, {
+      "name" : "Prez Ime",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.PREZ IME"
+    }, {
+      "name" : "Mjesto",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.MJESTO"
+    }, {
+      "name" : "Ulica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.ULICA"
+    }, {
+      "name" : "Pobl",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.POBL"
+    }, {
+      "name" : "Phone",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.PHONE"
+    }, {
+      "name" : "Fax",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.FAX"
+    }, {
+      "name" : "Vrsta PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.VRST PP"
+    }, {
+      "name" : "Naziv Vrste PP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.NAZ VRST VRSTA PP"
+    }, {
+      "name" : "PTT Broj",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.PTT BROJ"
+    }, {
+      "name" : "Naziv Mjesta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.NAZ MJ"
+    }, {
+      "name" : "Grupacija",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.V D KUPAC.GRUPACIJA1"
+    } ]
+  }
+}

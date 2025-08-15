@@ -1,0 +1,126 @@
+{
+  "presentationTable" : {
+    "name" : "Prodaja grupacije",
+    "presentationColumns" : [ {
+      "name" : "TVRTKA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.TVRTKA_ID"
+    }, {
+      "name" : "MJ_TROSKA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.MJ_TROSKA_ID"
+    }, {
+      "name" : "VRSTA_DOKUMENTA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.VRSTA_DOKUMENTA_ID"
+    }, {
+      "name" : "PODVRSTA_DOKUMENTA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.PODVRSTA_DOKUMENTA_ID"
+    }, {
+      "name" : "RAZLOG_DOKUMENTA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.RAZLOG_DOKUMENTA_ID"
+    }, {
+      "name" : "TIP_DOKUMENTA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.TIP_DOKUMENTA_ID"
+    }, {
+      "name" : "GRUPACIJA_KUPCA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.GRUPACIJA_KUPCA"
+    }, {
+      "name" : "DOSTAVNO_MJESTO_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DOSTAVNO_MJESTO_ID"
+    }, {
+      "name" : "DATE_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DATE_ID"
+    }, {
+      "name" : "CASSA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.CASSA_ID"
+    }, {
+      "name" : "AKCIJA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.AKCIJA_ID"
+    }, {
+      "name" : "VALUTA_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.VALUTA_ID"
+    }, {
+      "name" : "RADNIK_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.RADNIK_ID"
+    }, {
+      "name" : "KOMERCIJALIST_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.KOMERCIJALIST_ID"
+    }, {
+      "name" : "ARTIKL_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.ARTIKL_ID"
+    }, {
+      "name" : "TENDER_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.TENDER_ID"
+    }, {
+      "name" : "JEDINICA_MJERE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.JEDINICA_MJERE"
+    }, {
+      "name" : "BR_DOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.BR_DOK"
+    }, {
+      "name" : "BRDOK_EXT",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.BRDOK_EXT"
+    }, {
+      "name" : "DOK_OTPREMNICA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DOK_OTPREMNICA"
+    }, {
+      "name" : "DOK_PRODAJE",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DOK_PRODAJE"
+    }, {
+      "name" : "BRDOK_KUP",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.BRDOK_KUP"
+    }, {
+      "name" : "DATDOK",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DATDOK"
+    }, {
+      "name" : "OD_DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.OD_DVO"
+    }, {
+      "name" : "DO_DVO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DO_DVO"
+    }, {
+      "name" : "DAT_LIKV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DAT_LIKV"
+    }, {
+      "name" : "DOK_STORNA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DOK_STORNA"
+    }, {
+      "name" : "DOK_STATUS",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DOK_STATUS"
+    }, {
+      "name" : "NAPOMENA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.NAPOMENA"
+    }, {
+      "name" : "SIFRA_CASSA_VO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.SIFRA_CASSA_VO"
+    }, {
+      "name" : "TECAJ",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.TECAJ"
+    }, {
+      "name" : "SERIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.SERIJA"
+    }, {
+      "name" : "ROK_TRAJANJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.ROK_TRAJANJA"
+    }, {
+      "name" : "KOLICINA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.KOLICINA"
+    }, {
+      "name" : "REALIZACIJA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.REALIZACIJA"
+    }, {
+      "name" : "ISTORIJSKA_KLASA_DOBAVLJAC_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.ISTORIJSKA_KLASA_DOBAVLJAC_ID"
+    }, {
+      "name" : "TRENUTNA_KLASA_DOBAVLJAC_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.TRENUTNA_KLASA_DOBAVLJAC_ID"
+    }, {
+      "name" : "DATUM",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.DATUM"
+    }, {
+      "name" : "ROBNI_REPORT_FLAG",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.ROBNI_REPORT_FLAG"
+    }, {
+      "name" : "SKLADISTE_ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V_F_PRODAJA_GRUPACIJE.SKLADISTE_ID"
+    } ]
+  }
+}

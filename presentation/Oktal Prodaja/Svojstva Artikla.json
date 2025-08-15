@@ -1,0 +1,63 @@
+{
+  "presentationTable" : {
+    "name" : "Svojstva Artikla",
+    "presentationColumns" : [ {
+      "name" : "Vlasnik",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.VLASNIK"
+    }, {
+      "name" : "Sifra Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.SIFRA ARTIKLA"
+    }, {
+      "name" : "Naziv Artikla",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NAZIV ARTIKLA"
+    }, {
+      "name" : "Sifra Klasifikacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.SIFRA KLASIFIKACIJA"
+    }, {
+      "name" : "Naziv Klasifikacije",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NAZIV KLASIFIKACIJA"
+    }, {
+      "name" : "Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.OZNAKA"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NAZIV"
+    }, {
+      "name" : "NADR KLA ID",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NADR KLA ID"
+    }, {
+      "name" : "NADR OZNAKA",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NADR OZNAKA"
+    }, {
+      "name" : "NADR NAZIV",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NADR NAZIV"
+    }, {
+      "name" : "SIFRA DOBAVLJAC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.SIFRA DOBAVLJAC"
+    }, {
+      "name" : "NAZIV DOBAVLJAC",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.NAZIV DOBAVLJAC"
+    }, {
+      "name" : "DOBAVLJAC AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.DOBAVLJAC AKTIVAN"
+    }, {
+      "name" : "ARTIKL AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.ARTIKL AKTIVAN"
+    }, {
+      "name" : "KLASIFIKACIJA AKTIVAN",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.KLASIFIKACIJA AKTIVAN"
+    }, {
+      "name" : "ARTIKL DATUM OD",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.ARTIKL DATUM OD"
+    }, {
+      "name" : "ARTIKL DATUM DO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.ARTIKL DATUM DO"
+    }, {
+      "name" : "KLASIFIKACIJA DATUM OD",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.KLASIFIKACIJA DATUM OD"
+    }, {
+      "name" : "KLASIFIKACIJA DATUM DO",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Prodaja.V D SVOJSTVA ARTIKLA.KLASIFIKACIJA DATUM DO"
+    } ]
+  }
+}

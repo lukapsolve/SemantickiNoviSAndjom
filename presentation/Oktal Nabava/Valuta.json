@@ -1,0 +1,18 @@
+{
+  "presentationTable" : {
+    "name" : "Valuta",
+    "presentationColumns" : [ {
+      "name" : "Valuta",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_VALUTA.VALUTA"
+    }, {
+      "name" : "Oznaka",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_VALUTA.OZNAKA"
+    }, {
+      "name" : "Naziv",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_VALUTA.NAZIV"
+    }, {
+      "name" : "Jedinica",
+      "sourceLogicalColumn" : "logicalColumn:Oktal Nabava.D_VALUTA.JEDINICA"
+    } ]
+  }
+}
